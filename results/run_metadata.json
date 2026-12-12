@@ -1,0 +1,184 @@
+{
+ "run_finished": "2026-12-01 12:35:52",
+ "run_minutes": 1315.4,
+ "quarters": [
+  "2026Q1",
+  "2026Q2",
+  "2026Q3"
+ ],
+ "n_icsr": 1169232,
+ "n_target_icsr": 36376,
+ "seed": 42,
+ "profile": "standard",
+ "config": {
+  "YEAR": 2026,
+  "QUARTERS_WANTED": [
+   "2026Q1",
+   "2026Q2",
+   "2026Q3",
+   "2026Q4"
+  ],
+  "SUSPECT_ROLES": [
+   "PS",
+   "SS",
+   "I"
+  ],
+  "CV_SMQ": "Cardiometabolic syndrome",
+  "CV_SCOPE": [
+   "Narrow",
+   "Broad"
+  ],
+  "ICI": [
+   "NIVOLUMAB",
+   "PEMBROLIZUMAB",
+   "IPILIMUMAB",
+   "ATEZOLIZUMAB",
+   "DURVALUMAB",
+   "AVELUMAB",
+   "CEMIPLIMAB",
+   "DOSTARLIMAB",
+   "TREMELIMUMAB",
+   "RELATLIMAB",
+   "RETIFANLIMAB",
+   "TORIPALIMAB",
+   "TISLELIZUMAB",
+   "COSIBELIMAB",
+   "PENPULIMAB",
+   "SERPLULIMAB",
+   "SINTILIMAB",
+   "CAMRELIZUMAB"
+  ],
+  "MIN_TERM_FREQ": 10,
+  "EMB_DIM": 200,
+  "NSG_EPOCHS": 30,
+  "NSG_CKPTS": [
+   1,
+   5,
+   10,
+   20,
+   30
+  ],
+  "NSG_BATCH_POS": 256,
+  "NSG_LR": 0.001,
+  "NSG_ALPHA": 0.75,
+  "NSG_T": 1e-05,
+  "NSG_K": 7,
+  "NSG_REGEN_EVERY": 5,
+  "NTX_EPOCHS": 300,
+  "NTX_CKPTS": [
+   0,
+   100,
+   200,
+   300
+  ],
+  "NTX_LR": 0.01,
+  "NTX_TAU": 0.3,
+  "NTX_BATCH": 16,
+  "NTX_PROJ": 128,
+  "TSNE_PERPLEXITY": 30,
+  "TSNE_ITER": 3000,
+  "HDBSCAN_MIN_CLUSTER": 10,
+  "TSNE_STABILITY_SEEDS": [
+   1,
+   2,
+   3
+  ],
+  "PRIMARY_MODEL": "NSG-reaction2all",
+  "CV_MIN_PTS": 3,
+  "CV_MIN_ICSR": 100,
+  "MIN_A": 3,
+  "Z": 1.959964,
+  "BYSTANDER_SHARE": 0.5,
+  "N_SIGNALS_TO_EVALUATE": 30
+ },
+ "device": "cpu",
+ "python": "3.12.16",
+ "torch": "2.15.0+cpu",
+ "numpy": "2.5.5",
+ "pandas": "3.1.1",
+ "scikit-learn": "1.9.1",
+ "networkx": "3.7",
+ "inputs": [
+  {
+   "item": "FAERS 2026Q1",
+   "file": "faers_ascii_2026q1.zip",
+   "status": "downloaded from FDA",
+   "MB": 64.1,
+   "md5": "9543943131be84ffb2c905308d6f0f15"
+  },
+  {
+   "item": "FAERS 2026Q2",
+   "file": "faers_ascii_2026q2.zip",
+   "status": "downloaded from FDA",
+   "MB": 63.2,
+   "md5": "9d19356a6603efad252c5506ed81b539"
+  },
+  {
+   "item": "FAERS 2026Q3",
+   "file": "faers_ascii_2026q3.zip",
+   "status": "downloaded from FDA",
+   "MB": 62.6,
+   "md5": "327b8529e344ec5222b6bc359059ba61"
+  },
+  {
+   "item": "FAERS 2026Q4",
+   "file": "",
+   "status": "not available (not yet released, or download blocked)",
+   "MB": null,
+   "md5": ""
+  },
+  {
+   "item": "MedDRA PT file",
+   "file": "pt.asc",
+   "status": "present",
+   "MB": 1.44,
+   "md5": "b639cab1e8e110186e3e19c7697d5af8"
+  },
+  {
+   "item": "MedDRA LLT file",
+   "file": "llt.asc",
+   "status": "present",
+   "MB": 5.32,
+   "md5": "b70f0731cd098f2ff5934e3d318a77b3"
+  },
+  {
+   "item": "MedDRA hierarchy file",
+   "file": "mdhier.asc",
+   "status": "present",
+   "MB": 7.95,
+   "md5": "f8fc9e98eb37084b756f0f325688c484"
+  },
+  {
+   "item": "SMQ workbook (columns SMQ, SMQ_level1, sub_SMQ, NB, Criteria, pt, code)",
+   "file": "Cardiometabolic_SMQ_PT.xlsx",
+   "status": "present",
+   "MB": 0.12,
+   "md5": "ab2816c21a9ce0189e997561b37685e9"
+  },
+  {
+   "item": "oncology drug list (columns ingredient, oncology_class)",
+   "file": "oncology_drug_list.xlsx",
+   "status": "present",
+   "MB": 0.01,
+   "md5": "c825bd683b13801386581926b0bdbdec"
+  },
+  {
+   "item": "label-based drug–event reference (columns ingredient, pt [, label])",
+   "file": "",
+   "status": "optional — not provided",
+   "MB": null,
+   "md5": ""
+  }
+ ],
+ "language_model": "OpenAI gpt-4.1-mini",
+ "llm_calls": 350,
+ "llm_tokens": 1219179,
+ "pubmed_reachable": true,
+ "openfda_reachable": true,
+ "reference_file": false,
+ "n_syndromes": 30,
+ "n_pairs": 2989,
+ "n_triage": 122,
+ "n_evaluated": 30,
+ "caveat": "FAERS spontaneous reports: disproportionality, not causality; unobserved pairs are not verified negatives."
+}
