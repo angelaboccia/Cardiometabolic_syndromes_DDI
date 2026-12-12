@@ -1,0 +1,701 @@
+model,query_pt,rank,neighbour,cosine
+NSG-reaction2drug,Cardiotoxicity,1,Granulocyte count decreased,0.6179702281951904
+NSG-reaction2drug,Cardiotoxicity,2,Myocardial injury,0.6158919334411621
+NSG-reaction2drug,Cardiotoxicity,3,Congenital musculoskeletal disorder of limbs,0.6072936654090881
+NSG-reaction2drug,Cardiotoxicity,4,Pyuria,0.6024223566055298
+NSG-reaction2drug,Cardiotoxicity,5,Left ventricular dysfunction,0.5984111428260803
+NSG-reaction2drug,Cardiotoxicity,6,Electrocardiogram T wave abnormal,0.5803509950637817
+NSG-reaction2drug,Cardiotoxicity,7,Myelodysplastic syndrome with excess blasts,0.5757452845573425
+NSG-reaction2drug,Cardiotoxicity,8,Mantle cell lymphoma,0.5727578997612
+NSG-reaction2drug,Cardiotoxicity,9,Ureteritis,0.5705716013908386
+NSG-reaction2drug,Cardiotoxicity,10,Ejection fraction decreased,0.5676741600036621
+NSG-reaction2drug,Ejection fraction decreased,1,Heart failure with reduced ejection fraction,0.6803374290466309
+NSG-reaction2drug,Ejection fraction decreased,2,Left ventricular dysfunction,0.6540031433105469
+NSG-reaction2drug,Ejection fraction decreased,3,Echocardiogram abnormal,0.6469205617904663
+NSG-reaction2drug,Ejection fraction decreased,4,Cardiac dysfunction,0.646338164806366
+NSG-reaction2drug,Ejection fraction decreased,5,Left ventricular dilatation,0.6293849349021912
+NSG-reaction2drug,Ejection fraction decreased,6,Mitral valve thickening,0.61924809217453
+NSG-reaction2drug,Ejection fraction decreased,7,QRS axis abnormal,0.6188534498214722
+NSG-reaction2drug,Ejection fraction decreased,8,Pulmonary valve incompetence,0.6108776330947876
+NSG-reaction2drug,Ejection fraction decreased,9,Bundle branch block right,0.5980541706085205
+NSG-reaction2drug,Ejection fraction decreased,10,Mitral valve incompetence,0.5954294204711914
+NSG-reaction2drug,Myocarditis,1,Immune-mediated thyroiditis,0.7223756909370422
+NSG-reaction2drug,Myocarditis,2,Cytotoxic lesions of corpus callosum,0.7220121622085571
+NSG-reaction2drug,Myocarditis,3,Hypophysitis,0.7053797245025635
+NSG-reaction2drug,Myocarditis,4,Immune-mediated hepatic disorder,0.7053374648094177
+NSG-reaction2drug,Myocarditis,5,Immune-mediated dermatitis,0.6897238492965698
+NSG-reaction2drug,Myocarditis,6,Immune-mediated arthritis,0.6882309913635254
+NSG-reaction2drug,Myocarditis,7,Eastern Cooperative Oncology Group performance status worsened,0.6847507953643799
+NSG-reaction2drug,Myocarditis,8,Immune-mediated renal disorder,0.6829096078872681
+NSG-reaction2drug,Myocarditis,9,Immune-mediated cholangitis,0.6802494525909424
+NSG-reaction2drug,Myocarditis,10,Troponin T increased,0.6735260486602783
+NSG-reaction2drug,Cardiac failure,1,Pulmonary oedema,0.515913724899292
+NSG-reaction2drug,Cardiac failure,2,Diastolic dysfunction,0.5022058486938477
+NSG-reaction2drug,Cardiac failure,3,N-terminal prohormone brain natriuretic peptide increased,0.491641104221344
+NSG-reaction2drug,Cardiac failure,4,Cardiac failure chronic,0.4776226878166199
+NSG-reaction2drug,Cardiac failure,5,Coronary artery stenosis,0.4565306305885315
+NSG-reaction2drug,Cardiac failure,6,Pyogenic granuloma,0.4519265294075012
+NSG-reaction2drug,Cardiac failure,7,Blood pressure decreased,0.44911473989486694
+NSG-reaction2drug,Cardiac failure,8,Blood potassium abnormal,0.44824233651161194
+NSG-reaction2drug,Cardiac failure,9,Ejection fraction decreased,0.4481891393661499
+NSG-reaction2drug,Cardiac failure,10,Laryngeal discomfort,0.4405669569969177
+NSG-reaction2drug,Atrial fibrillation,1,Brain natriuretic peptide increased,0.5442954897880554
+NSG-reaction2drug,Atrial fibrillation,2,Dyspnoea exertional,0.5339444875717163
+NSG-reaction2drug,Atrial fibrillation,3,Increased upper airway secretion,0.5289766788482666
+NSG-reaction2drug,Atrial fibrillation,4,Obstructive sleep apnoea syndrome,0.5150871276855469
+NSG-reaction2drug,Atrial fibrillation,5,Bronchospasm,0.5119975209236145
+NSG-reaction2drug,Atrial fibrillation,6,Myoglobin blood increased,0.49661678075790405
+NSG-reaction2drug,Atrial fibrillation,7,Sensation of foreign body,0.4913525879383087
+NSG-reaction2drug,Atrial fibrillation,8,Plantar fasciitis,0.48064127564430237
+NSG-reaction2drug,Atrial fibrillation,9,Immune-mediated nephritis,0.4795941114425659
+NSG-reaction2drug,Atrial fibrillation,10,Pneumothorax,0.47472360730171204
+NSG-reaction2drug,Hypertension,1,Coeliac disease,0.615933358669281
+NSG-reaction2drug,Hypertension,2,Bursitis,0.5701042413711548
+NSG-reaction2drug,Hypertension,3,Hand deformity,0.5673021078109741
+NSG-reaction2drug,Hypertension,4,Rheumatoid factor positive,0.5664257407188416
+NSG-reaction2drug,Hypertension,5,Impaired healing,0.5643078088760376
+NSG-reaction2drug,Hypertension,6,Hypercholesterolaemia,0.5579919815063477
+NSG-reaction2drug,Hypertension,7,Lupus-like syndrome,0.5566641092300415
+NSG-reaction2drug,Hypertension,8,Glossodynia,0.5562007427215576
+NSG-reaction2drug,Hypertension,9,Exposure during pregnancy,0.5550057291984558
+NSG-reaction2drug,Hypertension,10,Breast cancer stage I,0.5539027452468872
+NSG-reaction2drug,Electrocardiogram QT prolonged,1,Torsade de pointes,0.5833831429481506
+NSG-reaction2drug,Electrocardiogram QT prolonged,2,Electrocardiogram ST segment elevation,0.564651608467102
+NSG-reaction2drug,Electrocardiogram QT prolonged,3,Mutism,0.5266168117523193
+NSG-reaction2drug,Electrocardiogram QT prolonged,4,Extrapyramidal disorder,0.5257306098937988
+NSG-reaction2drug,Electrocardiogram QT prolonged,5,Drug resistance,0.5247997641563416
+NSG-reaction2drug,Electrocardiogram QT prolonged,6,Pulseless electrical activity,0.5234324932098389
+NSG-reaction2drug,Electrocardiogram QT prolonged,7,Electrocardiogram T wave abnormal,0.5216488838195801
+NSG-reaction2drug,Electrocardiogram QT prolonged,8,Pupillary reflex impaired,0.5209897756576538
+NSG-reaction2drug,Electrocardiogram QT prolonged,9,Antidepressant discontinuation syndrome,0.5164063572883606
+NSG-reaction2drug,Electrocardiogram QT prolonged,10,Delusion of grandeur,0.5140500664710999
+NSG-reaction2drug,Pulmonary embolism,1,Lung opacity,0.5992822051048279
+NSG-reaction2drug,Pulmonary embolism,2,Full blood count abnormal,0.5872910618782043
+NSG-reaction2drug,Pulmonary embolism,3,Hyperphosphataemia,0.5833290815353394
+NSG-reaction2drug,Pulmonary embolism,4,Thrombosis,0.5771350860595703
+NSG-reaction2drug,Pulmonary embolism,5,End stage renal disease,0.5681935548782349
+NSG-reaction2drug,Pulmonary embolism,6,Hyperlipidaemia,0.5646770000457764
+NSG-reaction2drug,Pulmonary embolism,7,Blood test abnormal,0.5640120506286621
+NSG-reaction2drug,Pulmonary embolism,8,Benign prostatic hyperplasia,0.5622121095657349
+NSG-reaction2drug,Pulmonary embolism,9,Respiratory symptom,0.5574936270713806
+NSG-reaction2drug,Pulmonary embolism,10,Malignant melanoma stage 0,0.5570471286773682
+NSG-reaction2drug,Myocardial infarction,1,Glomerular filtration rate abnormal,0.5701172351837158
+NSG-reaction2drug,Myocardial infarction,2,COVID-19,0.5131876468658447
+NSG-reaction2drug,Myocardial infarction,3,Cerebral thrombosis,0.4962971806526184
+NSG-reaction2drug,Myocardial infarction,4,Facial pain,0.4840707778930664
+NSG-reaction2drug,Myocardial infarction,5,Blood cholesterol decreased,0.4840205907821655
+NSG-reaction2drug,Myocardial infarction,6,Cardiac pacemaker insertion,0.48190584778785706
+NSG-reaction2drug,Myocardial infarction,7,Diabetic foot,0.4801862835884094
+NSG-reaction2drug,Myocardial infarction,8,Blood glucose increased,0.4767981767654419
+NSG-reaction2drug,Myocardial infarction,9,Tension headache,0.47628143429756165
+NSG-reaction2drug,Myocardial infarction,10,Coronary arterial stent insertion,0.4758567810058594
+NSG-reaction2drug,Immune-mediated myocarditis,1,Hypophysitis,0.836158037185669
+NSG-reaction2drug,Immune-mediated myocarditis,2,Immune-mediated dermatitis,0.8358016014099121
+NSG-reaction2drug,Immune-mediated myocarditis,3,Immune-mediated hepatic disorder,0.8276828527450562
+NSG-reaction2drug,Immune-mediated myocarditis,4,Immune-mediated renal disorder,0.8264843225479126
+NSG-reaction2drug,Immune-mediated myocarditis,5,Immune-mediated thyroiditis,0.8248052000999451
+NSG-reaction2drug,Immune-mediated myocarditis,6,Immune-mediated hepatitis,0.8204737901687622
+NSG-reaction2drug,Immune-mediated myocarditis,7,Myocarditis-myositis-myasthenia gravis overlap syndrome,0.8120280504226685
+NSG-reaction2drug,Immune-mediated myocarditis,8,Immune-mediated adrenal insufficiency,0.8037696480751038
+NSG-reaction2drug,Immune-mediated myocarditis,9,Immune-mediated pancreatitis,0.8002400398254395
+NSG-reaction2drug,Immune-mediated myocarditis,10,Immune-mediated cholangitis,0.7950960397720337
+NSG-reaction2reaction,Cardiotoxicity,1,Systolic dysfunction,0.6884615421295166
+NSG-reaction2reaction,Cardiotoxicity,2,Ejection fraction decreased,0.6837917566299438
+NSG-reaction2reaction,Cardiotoxicity,3,Cardiomyopathy,0.670194149017334
+NSG-reaction2reaction,Cardiotoxicity,4,Electrocardiogram QT prolonged,0.670016884803772
+NSG-reaction2reaction,Cardiotoxicity,5,Toxic cardiomyopathy,0.6654084920883179
+NSG-reaction2reaction,Cardiotoxicity,6,Pulseless electrical activity,0.6576467752456665
+NSG-reaction2reaction,Cardiotoxicity,7,Ventricular arrhythmia,0.6560338735580444
+NSG-reaction2reaction,Cardiotoxicity,8,Cardiac output decreased,0.6517510414123535
+NSG-reaction2reaction,Cardiotoxicity,9,Long QT syndrome,0.6514055728912354
+NSG-reaction2reaction,Cardiotoxicity,10,Ischaemic hepatitis,0.6461652517318726
+NSG-reaction2reaction,Ejection fraction decreased,1,Cardiotoxicity,0.6837917566299438
+NSG-reaction2reaction,Ejection fraction decreased,2,Atrioventricular block complete,0.6621951460838318
+NSG-reaction2reaction,Ejection fraction decreased,3,Systolic dysfunction,0.6571817398071289
+NSG-reaction2reaction,Ejection fraction decreased,4,Acute left ventricular failure,0.6456385254859924
+NSG-reaction2reaction,Ejection fraction decreased,5,Left ventricular enlargement,0.6447396278381348
+NSG-reaction2reaction,Ejection fraction decreased,6,QRS axis abnormal,0.6288828253746033
+NSG-reaction2reaction,Ejection fraction decreased,7,Bundle branch block right,0.6264535784721375
+NSG-reaction2reaction,Ejection fraction decreased,8,Cardiac output decreased,0.6251015663146973
+NSG-reaction2reaction,Ejection fraction decreased,9,Bundle branch block left,0.6248248815536499
+NSG-reaction2reaction,Ejection fraction decreased,10,Myocardial injury,0.6246660351753235
+NSG-reaction2reaction,Myocarditis,1,Immune-mediated myocarditis,0.6501188278198242
+NSG-reaction2reaction,Myocarditis,2,Immune-mediated myositis,0.6315737962722778
+NSG-reaction2reaction,Myocarditis,3,Immune-mediated myasthenia gravis,0.6046573519706726
+NSG-reaction2reaction,Myocarditis,4,Myocarditis-myositis-myasthenia gravis overlap syndrome,0.5839353203773499
+NSG-reaction2reaction,Myocarditis,5,Acute myocardial infarction,0.5688556432723999
+NSG-reaction2reaction,Myocarditis,6,Troponin T increased,0.5588817596435547
+NSG-reaction2reaction,Myocarditis,7,Creatine kinase MB increased,0.5556069612503052
+NSG-reaction2reaction,Myocarditis,8,Cardiomyopathy,0.5527707934379578
+NSG-reaction2reaction,Myocarditis,9,Ischaemic hepatitis,0.545335590839386
+NSG-reaction2reaction,Myocarditis,10,Electrocardiogram T wave abnormal,0.5450649261474609
+NSG-reaction2reaction,Cardiac failure,1,Pulmonary sepsis,0.5133227705955505
+NSG-reaction2reaction,Cardiac failure,2,Pulmonary oedema,0.5045312643051147
+NSG-reaction2reaction,Cardiac failure,3,Hypervolaemia,0.4983004033565521
+NSG-reaction2reaction,Cardiac failure,4,Ventricular dysfunction,0.4933648705482483
+NSG-reaction2reaction,Cardiac failure,5,Acute pulmonary oedema,0.46285194158554077
+NSG-reaction2reaction,Cardiac failure,6,Ejection fraction decreased,0.45800358057022095
+NSG-reaction2reaction,Cardiac failure,7,Left ventricular failure,0.45411357283592224
+NSG-reaction2reaction,Cardiac failure,8,Arrhythmia induced cardiomyopathy,0.4391173720359802
+NSG-reaction2reaction,Cardiac failure,9,Atrial flutter,0.43390417098999023
+NSG-reaction2reaction,Cardiac failure,10,Pericardial effusion,0.4336850047111511
+NSG-reaction2reaction,Atrial fibrillation,1,Atrial flutter,0.5427881479263306
+NSG-reaction2reaction,Atrial fibrillation,2,Hypovolaemia,0.5406234860420227
+NSG-reaction2reaction,Atrial fibrillation,3,Bundle branch block left,0.5342683792114258
+NSG-reaction2reaction,Atrial fibrillation,4,Hyperkalaemia,0.5029072761535645
+NSG-reaction2reaction,Atrial fibrillation,5,Brain natriuretic peptide increased,0.502086877822876
+NSG-reaction2reaction,Atrial fibrillation,6,Heart failure with reduced ejection fraction,0.49515748023986816
+NSG-reaction2reaction,Atrial fibrillation,7,Cardiac arrest,0.487629771232605
+NSG-reaction2reaction,Atrial fibrillation,8,Sinus node dysfunction,0.47582557797431946
+NSG-reaction2reaction,Atrial fibrillation,9,Left atrial dilatation,0.4696730375289917
+NSG-reaction2reaction,Atrial fibrillation,10,Renal impairment,0.45617496967315674
+NSG-reaction2reaction,Hypertension,1,Oedema peripheral,0.6520164012908936
+NSG-reaction2reaction,Hypertension,2,Hypoaesthesia,0.6322142481803894
+NSG-reaction2reaction,Hypertension,3,General physical health deterioration,0.6313015818595886
+NSG-reaction2reaction,Hypertension,4,Drug intolerance,0.620013952255249
+NSG-reaction2reaction,Hypertension,5,Swelling,0.6128165125846863
+NSG-reaction2reaction,Hypertension,6,Abdominal discomfort,0.6126534938812256
+NSG-reaction2reaction,Hypertension,7,Drug hypersensitivity,0.6116476655006409
+NSG-reaction2reaction,Hypertension,8,Lower respiratory tract infection,0.6029447317123413
+NSG-reaction2reaction,Hypertension,9,Nasopharyngitis,0.5981956720352173
+NSG-reaction2reaction,Hypertension,10,Decreased appetite,0.5967133045196533
+NSG-reaction2reaction,Electrocardiogram QT prolonged,1,Long QT syndrome,0.6782940626144409
+NSG-reaction2reaction,Electrocardiogram QT prolonged,2,Torsade de pointes,0.6746658682823181
+NSG-reaction2reaction,Electrocardiogram QT prolonged,3,Cardiotoxicity,0.670016884803772
+NSG-reaction2reaction,Electrocardiogram QT prolonged,4,Electrocardiogram QRS complex prolonged,0.6565150618553162
+NSG-reaction2reaction,Electrocardiogram QT prolonged,5,Electrocardiogram PR prolongation,0.6343932151794434
+NSG-reaction2reaction,Electrocardiogram QT prolonged,6,Pulseless electrical activity,0.6259398460388184
+NSG-reaction2reaction,Electrocardiogram QT prolonged,7,Electrocardiogram QRS complex shortened,0.6197680234909058
+NSG-reaction2reaction,Electrocardiogram QT prolonged,8,Electrocardiogram T wave inversion,0.6112380027770996
+NSG-reaction2reaction,Electrocardiogram QT prolonged,9,Suspected suicide attempt,0.6089192628860474
+NSG-reaction2reaction,Electrocardiogram QT prolonged,10,Ejection fraction decreased,0.6070069670677185
+NSG-reaction2reaction,Pulmonary embolism,1,Hypophosphataemia,0.5798566341400146
+NSG-reaction2reaction,Pulmonary embolism,2,Troponin increased,0.5173732042312622
+NSG-reaction2reaction,Pulmonary embolism,3,Drug therapy,0.4986858665943146
+NSG-reaction2reaction,Pulmonary embolism,4,Cardiovascular disorder,0.4930618703365326
+NSG-reaction2reaction,Pulmonary embolism,5,Hyperphosphataemia,0.49272358417510986
+NSG-reaction2reaction,Pulmonary embolism,6,Bronchiectasis,0.4917426109313965
+NSG-reaction2reaction,Pulmonary embolism,7,Bacteroides infection,0.48533689975738525
+NSG-reaction2reaction,Pulmonary embolism,8,Activated partial thromboplastin time prolonged,0.4853023886680603
+NSG-reaction2reaction,Pulmonary embolism,9,End stage renal disease,0.4817160964012146
+NSG-reaction2reaction,Pulmonary embolism,10,Cardiogenic shock,0.48125341534614563
+NSG-reaction2reaction,Myocardial infarction,1,Internal haemorrhage,0.4891568124294281
+NSG-reaction2reaction,Myocardial infarction,2,Carotid artery occlusion,0.48858702182769775
+NSG-reaction2reaction,Myocardial infarction,3,Ventricular tachycardia,0.4565615653991699
+NSG-reaction2reaction,Myocardial infarction,4,Palmoplantar keratoderma,0.45048847794532776
+NSG-reaction2reaction,Myocardial infarction,5,Immunisation,0.45026057958602905
+NSG-reaction2reaction,Myocardial infarction,6,Subarachnoid haemorrhage,0.4412010908126831
+NSG-reaction2reaction,Myocardial infarction,7,Dehydration,0.4391323924064636
+NSG-reaction2reaction,Myocardial infarction,8,Pruritus genital,0.43890538811683655
+NSG-reaction2reaction,Myocardial infarction,9,Coronary artery occlusion,0.4357944130897522
+NSG-reaction2reaction,Myocardial infarction,10,Catheterisation cardiac,0.4289615750312805
+NSG-reaction2reaction,Immune-mediated myocarditis,1,Immune-mediated myasthenia gravis,0.7380926012992859
+NSG-reaction2reaction,Immune-mediated myocarditis,2,Immune-mediated myositis,0.715013325214386
+NSG-reaction2reaction,Immune-mediated myocarditis,3,Adrenocorticotropic hormone deficiency,0.6743212938308716
+NSG-reaction2reaction,Immune-mediated myocarditis,4,Myocarditis-myositis-myasthenia gravis overlap syndrome,0.6662970781326294
+NSG-reaction2reaction,Immune-mediated myocarditis,5,Myocarditis,0.6501188278198242
+NSG-reaction2reaction,Immune-mediated myocarditis,6,Myocardial injury,0.6498432159423828
+NSG-reaction2reaction,Immune-mediated myocarditis,7,Immune-mediated lung disease,0.6455745697021484
+NSG-reaction2reaction,Immune-mediated myocarditis,8,Immune-mediated hyperthyroidism,0.6446014642715454
+NSG-reaction2reaction,Immune-mediated myocarditis,9,Immune-mediated hepatitis,0.6352953910827637
+NSG-reaction2reaction,Immune-mediated myocarditis,10,Immune-mediated adrenal insufficiency,0.634740948677063
+NSG-reaction2all,Cardiotoxicity,1,Ejection fraction decreased,0.6884112358093262
+NSG-reaction2all,Cardiotoxicity,2,Electrocardiogram T wave inversion,0.669879138469696
+NSG-reaction2all,Cardiotoxicity,3,Systolic dysfunction,0.6615480780601501
+NSG-reaction2all,Cardiotoxicity,4,Left ventricular dilatation,0.6518364548683167
+NSG-reaction2all,Cardiotoxicity,5,Toxic cardiomyopathy,0.6482569575309753
+NSG-reaction2all,Cardiotoxicity,6,Long QT syndrome,0.6431154012680054
+NSG-reaction2all,Cardiotoxicity,7,Left ventricular dysfunction,0.6405965089797974
+NSG-reaction2all,Cardiotoxicity,8,Electrocardiogram T wave abnormal,0.6345638632774353
+NSG-reaction2all,Cardiotoxicity,9,Electrocardiogram QRS complex prolonged,0.6335271596908569
+NSG-reaction2all,Cardiotoxicity,10,Ventricular arrhythmia,0.6268529891967773
+NSG-reaction2all,Ejection fraction decreased,1,Left ventricular dilatation,0.7035753726959229
+NSG-reaction2all,Ejection fraction decreased,2,Cardiotoxicity,0.6884112358093262
+NSG-reaction2all,Ejection fraction decreased,3,Left ventricular dysfunction,0.6543560028076172
+NSG-reaction2all,Ejection fraction decreased,4,Heart failure with reduced ejection fraction,0.6288489699363708
+NSG-reaction2all,Ejection fraction decreased,5,Electrocardiogram T wave abnormal,0.6168909072875977
+NSG-reaction2all,Ejection fraction decreased,6,Systolic dysfunction,0.6064733266830444
+NSG-reaction2all,Ejection fraction decreased,7,Electrocardiogram T wave inversion,0.6013140082359314
+NSG-reaction2all,Ejection fraction decreased,8,Cardiac dysfunction,0.5989488363265991
+NSG-reaction2all,Ejection fraction decreased,9,Left atrial dilatation,0.5989302396774292
+NSG-reaction2all,Ejection fraction decreased,10,Sinus tachycardia,0.5926392078399658
+NSG-reaction2all,Myocarditis,1,Immune-mediated myasthenia gravis,0.6175014972686768
+NSG-reaction2all,Myocarditis,2,Immune-mediated myocarditis,0.6083129644393921
+NSG-reaction2all,Myocarditis,3,Myocarditis-myositis-myasthenia gravis overlap syndrome,0.5706429481506348
+NSG-reaction2all,Myocarditis,4,Immune-mediated myositis,0.5399457812309265
+NSG-reaction2all,Myocarditis,5,Restrictive cardiomyopathy,0.53232741355896
+NSG-reaction2all,Myocarditis,6,Ventricular arrhythmia,0.5306988954544067
+NSG-reaction2all,Myocarditis,7,Bundle branch block left,0.5257474184036255
+NSG-reaction2all,Myocarditis,8,Acute coronary syndrome,0.5216856002807617
+NSG-reaction2all,Myocarditis,9,Unmasking of previously unidentified disease,0.5214635133743286
+NSG-reaction2all,Myocarditis,10,Troponin I increased,0.5202694535255432
+NSG-reaction2all,Cardiac failure,1,Cardiac failure congestive,0.538068413734436
+NSG-reaction2all,Cardiac failure,2,Left ventricular failure,0.5370078086853027
+NSG-reaction2all,Cardiac failure,3,Heart failure with reduced ejection fraction,0.49636000394821167
+NSG-reaction2all,Cardiac failure,4,Cardiac failure chronic,0.4836944341659546
+NSG-reaction2all,Cardiac failure,5,Shock,0.47780781984329224
+NSG-reaction2all,Cardiac failure,6,Atrial fibrillation,0.47074073553085327
+NSG-reaction2all,Cardiac failure,7,Ventricular dysfunction,0.46866118907928467
+NSG-reaction2all,Cardiac failure,8,Bundle branch block left,0.4645337760448456
+NSG-reaction2all,Cardiac failure,9,Acute pulmonary oedema,0.4610140323638916
+NSG-reaction2all,Cardiac failure,10,Pericardial effusion,0.4602349102497101
+NSG-reaction2all,Atrial fibrillation,1,Atrial flutter,0.5340272188186646
+NSG-reaction2all,Atrial fibrillation,2,Pneumothorax,0.5212154388427734
+NSG-reaction2all,Atrial fibrillation,3,Cardiac dysfunction,0.4980238676071167
+NSG-reaction2all,Atrial fibrillation,4,Heart failure with reduced ejection fraction,0.49556979537010193
+NSG-reaction2all,Atrial fibrillation,5,Myocardial infarction,0.4825858473777771
+NSG-reaction2all,Atrial fibrillation,6,Renal disorder,0.47354453802108765
+NSG-reaction2all,Atrial fibrillation,7,Acute myocardial infarction,0.47234460711479187
+NSG-reaction2all,Atrial fibrillation,8,Cardiac failure,0.47074073553085327
+NSG-reaction2all,Atrial fibrillation,9,Cardiac disorder,0.4659089744091034
+NSG-reaction2all,Atrial fibrillation,10,Bronchospasm,0.4655309319496155
+NSG-reaction2all,Hypertension,1,Swelling,0.680826723575592
+NSG-reaction2all,Hypertension,2,General physical health deterioration,0.6701520681381226
+NSG-reaction2all,Hypertension,3,Dry mouth,0.652515709400177
+NSG-reaction2all,Hypertension,4,Drug intolerance,0.6457862854003906
+NSG-reaction2all,Hypertension,5,Joint swelling,0.6284201145172119
+NSG-reaction2all,Hypertension,6,Rash,0.623287558555603
+NSG-reaction2all,Hypertension,7,Lower respiratory tract infection,0.6208314895629883
+NSG-reaction2all,Hypertension,8,Asthenia,0.6206410527229309
+NSG-reaction2all,Hypertension,9,Blood cholesterol increased,0.6169732213020325
+NSG-reaction2all,Hypertension,10,Sleep disorder,0.6158315539360046
+NSG-reaction2all,Electrocardiogram QT prolonged,1,Long QT syndrome,0.6159001588821411
+NSG-reaction2all,Electrocardiogram QT prolonged,2,Haemodynamic instability,0.6154706478118896
+NSG-reaction2all,Electrocardiogram QT prolonged,3,Torsade de pointes,0.6077377796173096
+NSG-reaction2all,Electrocardiogram QT prolonged,4,Sinus tachycardia,0.6074126362800598
+NSG-reaction2all,Electrocardiogram QT prolonged,5,Ventricular arrhythmia,0.6052327156066895
+NSG-reaction2all,Electrocardiogram QT prolonged,6,Sinus bradycardia,0.6017670035362244
+NSG-reaction2all,Electrocardiogram QT prolonged,7,Cardiotoxicity,0.5999824404716492
+NSG-reaction2all,Electrocardiogram QT prolonged,8,Calcium ionised increased,0.5870176553726196
+NSG-reaction2all,Electrocardiogram QT prolonged,9,Electrocardiogram PR prolongation,0.5787591934204102
+NSG-reaction2all,Electrocardiogram QT prolonged,10,Nodal rhythm,0.5768724083900452
+NSG-reaction2all,Pulmonary embolism,1,Thrombosis,0.56748366355896
+NSG-reaction2all,Pulmonary embolism,2,Troponin increased,0.5139351487159729
+NSG-reaction2all,Pulmonary embolism,3,Blood test abnormal,0.5138846635818481
+NSG-reaction2all,Pulmonary embolism,4,Bronchiectasis,0.5002396702766418
+NSG-reaction2all,Pulmonary embolism,5,Respiratory symptom,0.49595949053764343
+NSG-reaction2all,Pulmonary embolism,6,Myasthenia gravis,0.4845007658004761
+NSG-reaction2all,Pulmonary embolism,7,Multiple organ dysfunction syndrome,0.4794219136238098
+NSG-reaction2all,Pulmonary embolism,8,Chronic obstructive pulmonary disease,0.47157561779022217
+NSG-reaction2all,Pulmonary embolism,9,Lung opacity,0.46791714429855347
+NSG-reaction2all,Pulmonary embolism,10,Full blood count abnormal,0.4638175070285797
+NSG-reaction2all,Myocardial infarction,1,COVID-19,0.5300999879837036
+NSG-reaction2all,Myocardial infarction,2,Carotid artery occlusion,0.5103870034217834
+NSG-reaction2all,Myocardial infarction,3,Atrial fibrillation,0.4825858473777771
+NSG-reaction2all,Myocardial infarction,4,Transient ischaemic attack,0.4756513237953186
+NSG-reaction2all,Myocardial infarction,5,Coronary artery occlusion,0.4686911106109619
+NSG-reaction2all,Myocardial infarction,6,Immunisation,0.466382771730423
+NSG-reaction2all,Myocardial infarction,7,Heart rate increased,0.4649932086467743
+NSG-reaction2all,Myocardial infarction,8,Cerebrovascular accident,0.4609247148036957
+NSG-reaction2all,Myocardial infarction,9,Lip swelling,0.4518532454967499
+NSG-reaction2all,Myocardial infarction,10,Arrhythmia,0.4510573744773865
+NSG-reaction2all,Immune-mediated myocarditis,1,Immune-mediated myasthenia gravis,0.796180009841919
+NSG-reaction2all,Immune-mediated myocarditis,2,Myocarditis-myositis-myasthenia gravis overlap syndrome,0.7707884311676025
+NSG-reaction2all,Immune-mediated myocarditis,3,Immune-mediated lung disease,0.7274859547615051
+NSG-reaction2all,Immune-mediated myocarditis,4,Immune-mediated thyroiditis,0.7208714485168457
+NSG-reaction2all,Immune-mediated myocarditis,5,Immune-mediated hepatic disorder,0.7188326716423035
+NSG-reaction2all,Immune-mediated myocarditis,6,Immune-mediated renal disorder,0.7169444561004639
+NSG-reaction2all,Immune-mediated myocarditis,7,Immune-mediated hypothyroidism,0.7154784202575684
+NSG-reaction2all,Immune-mediated myocarditis,8,Immune-mediated hyperthyroidism,0.7140237092971802
+NSG-reaction2all,Immune-mediated myocarditis,9,Immune-mediated hepatitis,0.7029474973678589
+NSG-reaction2all,Immune-mediated myocarditis,10,Immune-mediated myositis,0.7006028890609741
+NTX-reaction2drug,Cardiotoxicity,1,Neurotoxicity,0.7560849189758301
+NTX-reaction2drug,Cardiotoxicity,2,Marrow hyperplasia,0.6992284655570984
+NTX-reaction2drug,Cardiotoxicity,3,Polyneuropathy,0.6958512663841248
+NTX-reaction2drug,Cardiotoxicity,4,Lymphocyte count increased,0.6931676864624023
+NTX-reaction2drug,Cardiotoxicity,5,Electrocardiogram T wave inversion,0.6899086236953735
+NTX-reaction2drug,Cardiotoxicity,6,Granulocytopenia,0.6851999759674072
+NTX-reaction2drug,Cardiotoxicity,7,Myelodysplastic syndrome,0.6839312314987183
+NTX-reaction2drug,Cardiotoxicity,8,Ejection fraction decreased,0.6832594275474548
+NTX-reaction2drug,Cardiotoxicity,9,Neutropenia,0.6815328598022461
+NTX-reaction2drug,Cardiotoxicity,10,Procalcitonin increased,0.6757600903511047
+NTX-reaction2drug,Ejection fraction decreased,1,Pericardial effusion malignant,0.7044219970703125
+NTX-reaction2drug,Ejection fraction decreased,2,Heart failure with reduced ejection fraction,0.6962127685546875
+NTX-reaction2drug,Ejection fraction decreased,3,Lacrimal structure injury,0.6878145337104797
+NTX-reaction2drug,Ejection fraction decreased,4,Hypertrophic cardiomyopathy,0.6863682270050049
+NTX-reaction2drug,Ejection fraction decreased,5,Cardiotoxicity,0.6832594275474548
+NTX-reaction2drug,Ejection fraction decreased,6,Heart failure with midrange ejection fraction,0.6767091751098633
+NTX-reaction2drug,Ejection fraction decreased,7,Atrial thrombosis,0.6553640365600586
+NTX-reaction2drug,Ejection fraction decreased,8,Metastases to central nervous system,0.6539619565010071
+NTX-reaction2drug,Ejection fraction decreased,9,Dilated cardiomyopathy,0.6533998250961304
+NTX-reaction2drug,Ejection fraction decreased,10,Myelodysplastic syndrome,0.6471593379974365
+NTX-reaction2drug,Myocarditis,1,Pituitary enlargement,0.7552832365036011
+NTX-reaction2drug,Myocarditis,2,Central hypothyroidism,0.751768946647644
+NTX-reaction2drug,Myocarditis,3,Oral lichenoid reaction,0.7418563365936279
+NTX-reaction2drug,Myocarditis,4,Cytotoxic lesions of corpus callosum,0.736869752407074
+NTX-reaction2drug,Myocarditis,5,Hepatic function abnormal,0.6865983009338379
+NTX-reaction2drug,Myocarditis,6,Hypophysitis,0.6774365901947021
+NTX-reaction2drug,Myocarditis,7,Immune-mediated lung disease,0.6769238710403442
+NTX-reaction2drug,Myocarditis,8,Immune-mediated cystitis,0.6710063219070435
+NTX-reaction2drug,Myocarditis,9,Immune-mediated enterocolitis,0.669783353805542
+NTX-reaction2drug,Myocarditis,10,Dropped head syndrome,0.6670421361923218
+NTX-reaction2drug,Cardiac failure,1,Gouty tophus,0.6389076709747314
+NTX-reaction2drug,Cardiac failure,2,Serratia bacteraemia,0.6217900514602661
+NTX-reaction2drug,Cardiac failure,3,Acute coronary syndrome,0.6050066947937012
+NTX-reaction2drug,Cardiac failure,4,Atrioventricular block,0.6049078106880188
+NTX-reaction2drug,Cardiac failure,5,Systemic scleroderma,0.6039153933525085
+NTX-reaction2drug,Cardiac failure,6,Left ventricular hypertrophy,0.5973801612854004
+NTX-reaction2drug,Cardiac failure,7,Pulmonary oedema,0.5973421335220337
+NTX-reaction2drug,Cardiac failure,8,Hypotension,0.5853477120399475
+NTX-reaction2drug,Cardiac failure,9,Pseudoaldosteronism,0.5847768783569336
+NTX-reaction2drug,Cardiac failure,10,Transfusion-related circulatory overload,0.5730334520339966
+NTX-reaction2drug,Atrial fibrillation,1,Chest discomfort,0.6836662888526917
+NTX-reaction2drug,Atrial fibrillation,2,Prostatic specific antigen decreased,0.6787881851196289
+NTX-reaction2drug,Atrial fibrillation,3,Cardiac disorder,0.6652429103851318
+NTX-reaction2drug,Atrial fibrillation,4,Dyspnoea exertional,0.6398417353630066
+NTX-reaction2drug,Atrial fibrillation,5,Orthopnoea,0.6357545852661133
+NTX-reaction2drug,Atrial fibrillation,6,White blood cell disorder,0.6341243982315063
+NTX-reaction2drug,Atrial fibrillation,7,Eosinophilic granulomatosis with polyangiitis,0.6339466571807861
+NTX-reaction2drug,Atrial fibrillation,8,Pulmonary function test abnormal,0.6334758400917053
+NTX-reaction2drug,Atrial fibrillation,9,Plantar fasciitis,0.6281960606575012
+NTX-reaction2drug,Atrial fibrillation,10,Cardiac ventricular thrombosis,0.6268892288208008
+NTX-reaction2drug,Hypertension,1,Antiphospholipid antibodies,0.8536356687545776
+NTX-reaction2drug,Hypertension,2,Porphyria acute,0.8370997905731201
+NTX-reaction2drug,Hypertension,3,Walking aid user,0.8341343402862549
+NTX-reaction2drug,Hypertension,4,Muscle injury,0.8305690884590149
+NTX-reaction2drug,Hypertension,5,Sinusitis,0.8289490342140198
+NTX-reaction2drug,Hypertension,6,Foot deformity,0.8273393511772156
+NTX-reaction2drug,Hypertension,7,Joint destruction,0.8267415761947632
+NTX-reaction2drug,Hypertension,8,Joint range of motion decreased,0.8263305425643921
+NTX-reaction2drug,Hypertension,9,Rheumatic fever,0.8262978792190552
+NTX-reaction2drug,Hypertension,10,Mobility decreased,0.8259106874465942
+NTX-reaction2drug,Electrocardiogram QT prolonged,1,Pupillary light reflex tests abnormal,0.7367388606071472
+NTX-reaction2drug,Electrocardiogram QT prolonged,2,Electrocardiogram QT shortened,0.7271554470062256
+NTX-reaction2drug,Electrocardiogram QT prolonged,3,Cardiac output decreased,0.715375542640686
+NTX-reaction2drug,Electrocardiogram QT prolonged,4,Electrocardiogram QT interval abnormal,0.7139366865158081
+NTX-reaction2drug,Electrocardiogram QT prolonged,5,Psychomotor retardation,0.7107643485069275
+NTX-reaction2drug,Electrocardiogram QT prolonged,6,Bundle branch block right,0.6958078145980835
+NTX-reaction2drug,Electrocardiogram QT prolonged,7,Myoglobinuria,0.6957030296325684
+NTX-reaction2drug,Electrocardiogram QT prolonged,8,Ventricular extrasystoles,0.6833227872848511
+NTX-reaction2drug,Electrocardiogram QT prolonged,9,Torsade de pointes,0.6810489296913147
+NTX-reaction2drug,Electrocardiogram QT prolonged,10,Clonus,0.6769780516624451
+NTX-reaction2drug,Pulmonary embolism,1,Neuralgia,0.7479215264320374
+NTX-reaction2drug,Pulmonary embolism,2,Sleep disorder therapy,0.7450593709945679
+NTX-reaction2drug,Pulmonary embolism,3,Cardiogenic shock,0.7370031476020813
+NTX-reaction2drug,Pulmonary embolism,4,Benign prostatic hyperplasia,0.7341910600662231
+NTX-reaction2drug,Pulmonary embolism,5,Lung opacity,0.7292170524597168
+NTX-reaction2drug,Pulmonary embolism,6,Pleuritic pain,0.7263599038124084
+NTX-reaction2drug,Pulmonary embolism,7,Hypophosphataemia,0.7256574034690857
+NTX-reaction2drug,Pulmonary embolism,8,End stage renal disease,0.7169501185417175
+NTX-reaction2drug,Pulmonary embolism,9,Transaminases increased,0.7112191915512085
+NTX-reaction2drug,Pulmonary embolism,10,Bacteroides infection,0.7097928524017334
+NTX-reaction2drug,Myocardial infarction,1,Nerve compression,0.6860350370407104
+NTX-reaction2drug,Myocardial infarction,2,Essential hypertension,0.6177011728286743
+NTX-reaction2drug,Myocardial infarction,3,Intervertebral disc injury,0.6146059632301331
+NTX-reaction2drug,Myocardial infarction,4,Rotator cuff syndrome,0.5943896174430847
+NTX-reaction2drug,Myocardial infarction,5,Gastric cancer,0.5863001346588135
+NTX-reaction2drug,Myocardial infarction,6,Meniscus injury,0.5800384283065796
+NTX-reaction2drug,Myocardial infarction,7,Muscle rupture,0.5730782747268677
+NTX-reaction2drug,Myocardial infarction,8,Cardiovascular symptom,0.5708608627319336
+NTX-reaction2drug,Myocardial infarction,9,Intervertebral disc disorder,0.5663528442382812
+NTX-reaction2drug,Myocardial infarction,10,Medical induction of coma,0.5558623671531677
+NTX-reaction2drug,Immune-mediated myocarditis,1,Immune-mediated arthritis,0.8738201856613159
+NTX-reaction2drug,Immune-mediated myocarditis,2,Hypophysitis,0.869098424911499
+NTX-reaction2drug,Immune-mediated myocarditis,3,Immune-mediated oesophagitis,0.8671725988388062
+NTX-reaction2drug,Immune-mediated myocarditis,4,Immune-mediated lung disease,0.866522490978241
+NTX-reaction2drug,Immune-mediated myocarditis,5,Immune-mediated gastritis,0.8662177920341492
+NTX-reaction2drug,Immune-mediated myocarditis,6,Immune-mediated hepatitis,0.8658679723739624
+NTX-reaction2drug,Immune-mediated myocarditis,7,Immune-mediated uveitis,0.8637946844100952
+NTX-reaction2drug,Immune-mediated myocarditis,8,Immune-mediated pericarditis,0.8635712265968323
+NTX-reaction2drug,Immune-mediated myocarditis,9,Immune-mediated renal disorder,0.8599240183830261
+NTX-reaction2drug,Immune-mediated myocarditis,10,Immune-mediated pancreatitis,0.856937050819397
+NTX-reaction2reaction,Cardiotoxicity,1,Ischaemic hepatitis,0.7647713422775269
+NTX-reaction2reaction,Cardiotoxicity,2,Distributive shock,0.7523608803749084
+NTX-reaction2reaction,Cardiotoxicity,3,Ejection fraction decreased,0.7395625710487366
+NTX-reaction2reaction,Cardiotoxicity,4,Vasoplegia syndrome,0.7390711307525635
+NTX-reaction2reaction,Cardiotoxicity,5,Torsade de pointes,0.7379472851753235
+NTX-reaction2reaction,Cardiotoxicity,6,Arrhythmia induced cardiomyopathy,0.7350624799728394
+NTX-reaction2reaction,Cardiotoxicity,7,Pulseless electrical activity,0.7335537672042847
+NTX-reaction2reaction,Cardiotoxicity,8,Hypotensive crisis,0.7320150136947632
+NTX-reaction2reaction,Cardiotoxicity,9,Ventricular arrhythmia,0.7276511788368225
+NTX-reaction2reaction,Cardiotoxicity,10,Atrioventricular block second degree,0.7268282771110535
+NTX-reaction2reaction,Ejection fraction decreased,1,Systolic dysfunction,0.8315442800521851
+NTX-reaction2reaction,Ejection fraction decreased,2,Ventricular arrhythmia,0.7943612337112427
+NTX-reaction2reaction,Ejection fraction decreased,3,Right ventricular dysfunction,0.7829575538635254
+NTX-reaction2reaction,Ejection fraction decreased,4,Bradyarrhythmia,0.7822893261909485
+NTX-reaction2reaction,Ejection fraction decreased,5,Left ventricle outflow tract obstruction,0.7813907861709595
+NTX-reaction2reaction,Ejection fraction decreased,6,Atrioventricular block second degree,0.7809031009674072
+NTX-reaction2reaction,Ejection fraction decreased,7,Electrocardiogram ST segment elevation,0.7785584926605225
+NTX-reaction2reaction,Ejection fraction decreased,8,Stress cardiomyopathy,0.7737590074539185
+NTX-reaction2reaction,Ejection fraction decreased,9,Cardiac contractility decreased,0.7732996940612793
+NTX-reaction2reaction,Ejection fraction decreased,10,Cardiac output decreased,0.7669932842254639
+NTX-reaction2reaction,Myocarditis,1,Necrotising myositis,0.7315444350242615
+NTX-reaction2reaction,Myocarditis,2,Autoimmune myositis,0.6694300174713135
+NTX-reaction2reaction,Myocarditis,3,Unmasking of previously unidentified disease,0.6689737439155579
+NTX-reaction2reaction,Myocarditis,4,Myocardial fibrosis,0.664753794670105
+NTX-reaction2reaction,Myocarditis,5,Myopericarditis,0.6641583442687988
+NTX-reaction2reaction,Myocarditis,6,Acute myocardial infarction,0.6589517593383789
+NTX-reaction2reaction,Myocarditis,7,Sinus tachycardia,0.6518924236297607
+NTX-reaction2reaction,Myocarditis,8,Cardiac failure high output,0.6438905000686646
+NTX-reaction2reaction,Myocarditis,9,Respiratory alkalosis,0.6347067356109619
+NTX-reaction2reaction,Myocarditis,10,Thyrotoxic crisis,0.6338980197906494
+NTX-reaction2reaction,Cardiac failure,1,Sepsis,0.7214644551277161
+NTX-reaction2reaction,Cardiac failure,2,International normalised ratio increased,0.6530172824859619
+NTX-reaction2reaction,Cardiac failure,3,Cardiorenal syndrome,0.6508575081825256
+NTX-reaction2reaction,Cardiac failure,4,Haematoma infection,0.6451681852340698
+NTX-reaction2reaction,Cardiac failure,5,Pneumothorax,0.6409657597541809
+NTX-reaction2reaction,Cardiac failure,6,Acute lung injury,0.6397067308425903
+NTX-reaction2reaction,Cardiac failure,7,Anticoagulation drug level above therapeutic,0.6365325450897217
+NTX-reaction2reaction,Cardiac failure,8,Emphysematous cystitis,0.6341207027435303
+NTX-reaction2reaction,Cardiac failure,9,Respiratory gas exchange disorder,0.6293889284133911
+NTX-reaction2reaction,Cardiac failure,10,Device related infection,0.6232665181159973
+NTX-reaction2reaction,Atrial fibrillation,1,Dialysis related complication,0.7139397859573364
+NTX-reaction2reaction,Atrial fibrillation,2,Pericardial effusion,0.6778536438941956
+NTX-reaction2reaction,Atrial fibrillation,3,Atrioventricular block,0.6657524704933167
+NTX-reaction2reaction,Atrial fibrillation,4,Pleural effusion,0.6544950008392334
+NTX-reaction2reaction,Atrial fibrillation,5,Cardiac failure congestive,0.6401582956314087
+NTX-reaction2reaction,Atrial fibrillation,6,Coronary artery stenosis,0.6385205984115601
+NTX-reaction2reaction,Atrial fibrillation,7,Red blood cell transfusion,0.6328779458999634
+NTX-reaction2reaction,Atrial fibrillation,8,Arterial stenosis,0.6257601976394653
+NTX-reaction2reaction,Atrial fibrillation,9,Cardioversion,0.6221652030944824
+NTX-reaction2reaction,Atrial fibrillation,10,Blood gases abnormal,0.6183421611785889
+NTX-reaction2reaction,Hypertension,1,Asthenia,0.763247013092041
+NTX-reaction2reaction,Hypertension,2,Oedema peripheral,0.7586108446121216
+NTX-reaction2reaction,Hypertension,3,Liver function test increased,0.7399668097496033
+NTX-reaction2reaction,Hypertension,4,Pyrexia,0.7392813563346863
+NTX-reaction2reaction,Hypertension,5,Dyspnoea,0.7371665239334106
+NTX-reaction2reaction,Hypertension,6,C-reactive protein increased,0.7271232604980469
+NTX-reaction2reaction,Hypertension,7,Fluid retention,0.7211949229240417
+NTX-reaction2reaction,Hypertension,8,Body temperature increased,0.7074140906333923
+NTX-reaction2reaction,Hypertension,9,Feeling hot,0.6830394268035889
+NTX-reaction2reaction,Hypertension,10,Blood cholesterol increased,0.6796208620071411
+NTX-reaction2reaction,Electrocardiogram QT prolonged,1,Electrocardiogram T wave abnormal,0.7797061204910278
+NTX-reaction2reaction,Electrocardiogram QT prolonged,2,Blood bicarbonate decreased,0.7742557525634766
+NTX-reaction2reaction,Electrocardiogram QT prolonged,3,Calcium ionised increased,0.7598007917404175
+NTX-reaction2reaction,Electrocardiogram QT prolonged,4,Electrocardiogram PR prolongation,0.753463625907898
+NTX-reaction2reaction,Electrocardiogram QT prolonged,5,Ketonuria,0.7450882196426392
+NTX-reaction2reaction,Electrocardiogram QT prolonged,6,Blood osmolarity decreased,0.7437697649002075
+NTX-reaction2reaction,Electrocardiogram QT prolonged,7,Anion gap increased,0.7430081367492676
+NTX-reaction2reaction,Electrocardiogram QT prolonged,8,Miosis,0.7401099801063538
+NTX-reaction2reaction,Electrocardiogram QT prolonged,9,Nodal rhythm,0.738521933555603
+NTX-reaction2reaction,Electrocardiogram QT prolonged,10,Electrocardiogram T wave inversion,0.7362749576568604
+NTX-reaction2reaction,Pulmonary embolism,1,Haemoptysis,0.7760922908782959
+NTX-reaction2reaction,Pulmonary embolism,2,Idiopathic interstitial pneumonia,0.72262042760849
+NTX-reaction2reaction,Pulmonary embolism,3,Pericarditis constrictive,0.692960262298584
+NTX-reaction2reaction,Pulmonary embolism,4,Pneumococcal infection,0.6903496980667114
+NTX-reaction2reaction,Pulmonary embolism,5,Chronic obstructive pulmonary disease,0.6821063756942749
+NTX-reaction2reaction,Pulmonary embolism,6,Normochromic normocytic anaemia,0.6626787781715393
+NTX-reaction2reaction,Pulmonary embolism,7,Iron deficiency,0.6403887271881104
+NTX-reaction2reaction,Pulmonary embolism,8,Rales,0.6387713551521301
+NTX-reaction2reaction,Pulmonary embolism,9,Hyperphosphataemia,0.626542329788208
+NTX-reaction2reaction,Pulmonary embolism,10,Bacterial infection,0.6217139363288879
+NTX-reaction2reaction,Myocardial infarction,1,Orthostatic hypotension,0.6783213019371033
+NTX-reaction2reaction,Myocardial infarction,2,Palmoplantar keratoderma,0.6765720248222351
+NTX-reaction2reaction,Myocardial infarction,3,Cardiospasm,0.6765245199203491
+NTX-reaction2reaction,Myocardial infarction,4,Pruritus genital,0.6662863492965698
+NTX-reaction2reaction,Myocardial infarction,5,Atrial tachycardia,0.6586155891418457
+NTX-reaction2reaction,Myocardial infarction,6,Neuroglycopenia,0.6560625433921814
+NTX-reaction2reaction,Myocardial infarction,7,Loss of consciousness,0.654147744178772
+NTX-reaction2reaction,Myocardial infarction,8,Cerebrovascular accident,0.652595579624176
+NTX-reaction2reaction,Myocardial infarction,9,Immunisation,0.6450201272964478
+NTX-reaction2reaction,Myocardial infarction,10,Sternal fracture,0.6389015913009644
+NTX-reaction2reaction,Immune-mediated myocarditis,1,Fulminant type 1 diabetes mellitus,0.8324393033981323
+NTX-reaction2reaction,Immune-mediated myocarditis,2,Immune-mediated myasthenia gravis,0.8140286207199097
+NTX-reaction2reaction,Immune-mediated myocarditis,3,Immune-mediated pericarditis,0.804057776927948
+NTX-reaction2reaction,Immune-mediated myocarditis,4,Immune-mediated hypothyroidism,0.788477897644043
+NTX-reaction2reaction,Immune-mediated myocarditis,5,Immune-mediated hyperthyroidism,0.7775278687477112
+NTX-reaction2reaction,Immune-mediated myocarditis,6,Immune-mediated nephritis,0.7769932746887207
+NTX-reaction2reaction,Immune-mediated myocarditis,7,Immune-mediated pancreatitis,0.7744204998016357
+NTX-reaction2reaction,Immune-mediated myocarditis,8,Immune-mediated hypophysitis,0.7739646434783936
+NTX-reaction2reaction,Immune-mediated myocarditis,9,Adrenocorticotropic hormone deficiency,0.7623263001441956
+NTX-reaction2reaction,Immune-mediated myocarditis,10,Immune-mediated renal disorder,0.7607181072235107
+NTX-reaction2all,Cardiotoxicity,1,Toxic cardiomyopathy,0.7340292930603027
+NTX-reaction2all,Cardiotoxicity,2,Inappropriate antidiuretic hormone secretion,0.7126083374023438
+NTX-reaction2all,Cardiotoxicity,3,Hyperlactacidaemia,0.7070294618606567
+NTX-reaction2all,Cardiotoxicity,4,Drug clearance decreased,0.698401927947998
+NTX-reaction2all,Cardiotoxicity,5,Systolic dysfunction,0.6972801089286804
+NTX-reaction2all,Cardiotoxicity,6,Sinus bradycardia,0.6926411390304565
+NTX-reaction2all,Cardiotoxicity,7,Global longitudinal strain abnormal,0.6916913986206055
+NTX-reaction2all,Cardiotoxicity,8,Hypermagnesaemia,0.6862508058547974
+NTX-reaction2all,Cardiotoxicity,9,Torsade de pointes,0.6837142705917358
+NTX-reaction2all,Cardiotoxicity,10,Electrocardiogram QT prolonged,0.682213544845581
+NTX-reaction2all,Ejection fraction decreased,1,Global longitudinal strain abnormal,0.7921915650367737
+NTX-reaction2all,Ejection fraction decreased,2,Cardiac failure acute,0.7737084627151489
+NTX-reaction2all,Ejection fraction decreased,3,Cardiomyopathy,0.7365601062774658
+NTX-reaction2all,Ejection fraction decreased,4,Acute left ventricular failure,0.7234455347061157
+NTX-reaction2all,Ejection fraction decreased,5,Sinus node dysfunction,0.7204921245574951
+NTX-reaction2all,Ejection fraction decreased,6,Atrial thrombosis,0.7163355350494385
+NTX-reaction2all,Ejection fraction decreased,7,Left ventricular dysfunction,0.7089080214500427
+NTX-reaction2all,Ejection fraction decreased,8,Troponin I increased,0.7022458910942078
+NTX-reaction2all,Ejection fraction decreased,9,Atrioventricular block complete,0.7013074159622192
+NTX-reaction2all,Ejection fraction decreased,10,Defect conduction intraventricular,0.7001040577888489
+NTX-reaction2all,Myocarditis,1,Autoimmune colitis,0.7217674255371094
+NTX-reaction2all,Myocarditis,2,Hypopituitarism,0.7035863399505615
+NTX-reaction2all,Myocarditis,3,Gastrointestinal toxicity,0.6731699109077454
+NTX-reaction2all,Myocarditis,4,Adrenalitis,0.6577248573303223
+NTX-reaction2all,Myocarditis,5,Polyneuropathy,0.6570615768432617
+NTX-reaction2all,Myocarditis,6,Adrenocortical insufficiency acute,0.6561868786811829
+NTX-reaction2all,Myocarditis,7,Immune-mediated encephalitis,0.6559604406356812
+NTX-reaction2all,Myocarditis,8,Myxoedema,0.651524543762207
+NTX-reaction2all,Myocarditis,9,Small cell lung cancer extensive stage,0.6489163637161255
+NTX-reaction2all,Myocarditis,10,Myocarditis-myositis-myasthenia gravis overlap syndrome,0.6459043025970459
+NTX-reaction2all,Cardiac failure,1,Pneumothorax,0.73015296459198
+NTX-reaction2all,Cardiac failure,2,Pulmonary hypertension,0.7263088226318359
+NTX-reaction2all,Cardiac failure,3,Cardiac failure congestive,0.6968061923980713
+NTX-reaction2all,Cardiac failure,4,Cardiac ventricular thrombosis,0.692786693572998
+NTX-reaction2all,Cardiac failure,5,Pleural effusion,0.6807972192764282
+NTX-reaction2all,Cardiac failure,6,Hypoxia,0.6682466864585876
+NTX-reaction2all,Cardiac failure,7,Hypereosinophilic syndrome,0.6652944087982178
+NTX-reaction2all,Cardiac failure,8,Heart sounds abnormal,0.6600874662399292
+NTX-reaction2all,Cardiac failure,9,Pleural disorder,0.6568139791488647
+NTX-reaction2all,Cardiac failure,10,Haemoptysis,0.6482794284820557
+NTX-reaction2all,Atrial fibrillation,1,Pulmonary oedema,0.7884217500686646
+NTX-reaction2all,Atrial fibrillation,2,Coronary artery thrombosis,0.7305262684822083
+NTX-reaction2all,Atrial fibrillation,3,Cardiac failure congestive,0.6767738461494446
+NTX-reaction2all,Atrial fibrillation,4,Arrhythmia supraventricular,0.6742880344390869
+NTX-reaction2all,Atrial fibrillation,5,Brain hypoxia,0.6541848182678223
+NTX-reaction2all,Atrial fibrillation,6,Hypertensive crisis,0.650823175907135
+NTX-reaction2all,Atrial fibrillation,7,Left ventricular failure,0.6498817205429077
+NTX-reaction2all,Atrial fibrillation,8,Upper airway obstruction,0.6374450922012329
+NTX-reaction2all,Atrial fibrillation,9,Bundle branch block,0.618822455406189
+NTX-reaction2all,Atrial fibrillation,10,Conduction disorder,0.6037904024124146
+NTX-reaction2all,Hypertension,1,Chest pain,0.7979373931884766
+NTX-reaction2all,Hypertension,2,Swelling,0.7803148627281189
+NTX-reaction2all,Hypertension,3,Contusion,0.7499566078186035
+NTX-reaction2all,Hypertension,4,Gastrointestinal disorder,0.7423181533813477
+NTX-reaction2all,Hypertension,5,Oedema peripheral,0.7418301105499268
+NTX-reaction2all,Hypertension,6,Lung disorder,0.741419792175293
+NTX-reaction2all,Hypertension,7,Dry mouth,0.7329687476158142
+NTX-reaction2all,Hypertension,8,Pulmonary fibrosis,0.7324930429458618
+NTX-reaction2all,Hypertension,9,Therapy non-responder,0.7309231758117676
+NTX-reaction2all,Hypertension,10,Hypercholesterolaemia,0.7240356206893921
+NTX-reaction2all,Electrocardiogram QT prolonged,1,Sinus tachycardia,0.8000571727752686
+NTX-reaction2all,Electrocardiogram QT prolonged,2,Sinus bradycardia,0.771892786026001
+NTX-reaction2all,Electrocardiogram QT prolonged,3,Electrocardiogram QRS complex shortened,0.7602355480194092
+NTX-reaction2all,Electrocardiogram QT prolonged,4,Agonal respiration,0.7594456672668457
+NTX-reaction2all,Electrocardiogram QT prolonged,5,Electrocardiogram PR prolongation,0.7542811632156372
+NTX-reaction2all,Electrocardiogram QT prolonged,6,Depressed level of consciousness,0.7341885566711426
+NTX-reaction2all,Electrocardiogram QT prolonged,7,Hypothermia,0.7286175489425659
+NTX-reaction2all,Electrocardiogram QT prolonged,8,Ventricular arrhythmia,0.7171066999435425
+NTX-reaction2all,Electrocardiogram QT prolonged,9,Electrocardiogram QT shortened,0.715530276298523
+NTX-reaction2all,Electrocardiogram QT prolonged,10,Myoglobinuria,0.7150301933288574
+NTX-reaction2all,Pulmonary embolism,1,Effusion,0.7401918172836304
+NTX-reaction2all,Pulmonary embolism,2,Full blood count abnormal,0.7308412790298462
+NTX-reaction2all,Pulmonary embolism,3,Antacid therapy,0.7300699353218079
+NTX-reaction2all,Pulmonary embolism,4,Total lung capacity decreased,0.7208312749862671
+NTX-reaction2all,Pulmonary embolism,5,Hypophosphataemia,0.718708336353302
+NTX-reaction2all,Pulmonary embolism,6,Ascites,0.7171446084976196
+NTX-reaction2all,Pulmonary embolism,7,Coronary artery disease,0.711453914642334
+NTX-reaction2all,Pulmonary embolism,8,Malignant melanoma stage 0,0.7100815176963806
+NTX-reaction2all,Pulmonary embolism,9,Ejection fraction abnormal,0.700113832950592
+NTX-reaction2all,Pulmonary embolism,10,Pleuritic pain,0.6902084350585938
+NTX-reaction2all,Myocardial infarction,1,Aortic valve replacement,0.6801645159721375
+NTX-reaction2all,Myocardial infarction,2,Catheterisation cardiac,0.6748267412185669
+NTX-reaction2all,Myocardial infarction,3,Aortic occlusion,0.6745680570602417
+NTX-reaction2all,Myocardial infarction,4,Diabetic complication,0.6468093395233154
+NTX-reaction2all,Myocardial infarction,5,Shock hypoglycaemic,0.6465825438499451
+NTX-reaction2all,Myocardial infarction,6,Peripheral embolism,0.6281929016113281
+NTX-reaction2all,Myocardial infarction,7,Cardiac pacemaker insertion,0.6270485520362854
+NTX-reaction2all,Myocardial infarction,8,Cardioversion,0.6237605810165405
+NTX-reaction2all,Myocardial infarction,9,Implantable defibrillator insertion,0.606740415096283
+NTX-reaction2all,Myocardial infarction,10,Urine output increased,0.6060160398483276
+NTX-reaction2all,Immune-mediated myocarditis,1,Immune-mediated lung disease,0.775947093963623
+NTX-reaction2all,Immune-mediated myocarditis,2,Immune-mediated myasthenia gravis,0.7734726667404175
+NTX-reaction2all,Immune-mediated myocarditis,3,Immune-mediated hyperthyroidism,0.766286313533783
+NTX-reaction2all,Immune-mediated myocarditis,4,Immune-mediated pericarditis,0.7537437677383423
+NTX-reaction2all,Immune-mediated myocarditis,5,Myocarditis-myositis-myasthenia gravis overlap syndrome,0.7502956986427307
+NTX-reaction2all,Immune-mediated myocarditis,6,Tumour embolism,0.7502331733703613
+NTX-reaction2all,Immune-mediated myocarditis,7,Immune-mediated thyroiditis,0.7457038760185242
+NTX-reaction2all,Immune-mediated myocarditis,8,Immune-mediated pancreatitis,0.7410904765129089
+NTX-reaction2all,Immune-mediated myocarditis,9,Thrombophlebitis migrans,0.7326902747154236
+NTX-reaction2all,Immune-mediated myocarditis,10,Secondary adrenocortical insufficiency,0.7294479012489319
+TF-IDF of the PT names,Cardiotoxicity,1,Asterixis,0.4329811817869441
+TF-IDF of the PT names,Cardiotoxicity,2,Epididymitis,0.4240999298502767
+TF-IDF of the PT names,Cardiotoxicity,3,Illusion,0.39305088200058436
+TF-IDF of the PT names,Cardiotoxicity,4,Confusional state,0.39206409151265176
+TF-IDF of the PT names,Cardiotoxicity,5,Hypocoagulable state,0.3824615641046165
+TF-IDF of the PT names,Cardiotoxicity,6,Dreamy state,0.38236942484356806
+TF-IDF of the PT names,Cardiotoxicity,7,Hyperosmolar state,0.3756158981841922
+TF-IDF of the PT names,Cardiotoxicity,8,Diplegia,0.3746524066371212
+TF-IDF of the PT names,Cardiotoxicity,9,Papilloedema,0.3682297023086819
+TF-IDF of the PT names,Cardiotoxicity,10,Proctectomy,0.36584312291374343
+TF-IDF of the PT names,Ejection fraction decreased,1,Performance status decreased,0.7351607034821162
+TF-IDF of the PT names,Ejection fraction decreased,2,Base excess decreased,0.732638986911552
+TF-IDF of the PT names,Ejection fraction decreased,3,Micturition frequency decreased,0.7237785235969078
+TF-IDF of the PT names,Ejection fraction decreased,4,Inspiratory capacity decreased,0.7233101489801468
+TF-IDF of the PT names,Ejection fraction decreased,5,Plateletcrit decreased,0.722951397892567
+TF-IDF of the PT names,Ejection fraction decreased,6,Decreased interest,0.7229507891511853
+TF-IDF of the PT names,Ejection fraction decreased,7,Progesterone decreased,0.7229429983833642
+TF-IDF of the PT names,Ejection fraction decreased,8,Mobility decreased,0.7228741716519995
+TF-IDF of the PT names,Ejection fraction decreased,9,Haptoglobin decreased,0.7228276149048902
+TF-IDF of the PT names,Ejection fraction decreased,10,Decreased gait velocity,0.7225338117013307
+TF-IDF of the PT names,Myocarditis,1,Hypersensitivity myocarditis,0.7520665600145366
+TF-IDF of the PT names,Myocarditis,2,Eosinophilic myocarditis,0.7294722065644159
+TF-IDF of the PT names,Myocarditis,3,Hypersensitivity,0.6056383313777116
+TF-IDF of the PT names,Myocarditis,4,Viral myocarditis,0.5771885113026893
+TF-IDF of the PT names,Myocarditis,5,Type I hypersensitivity,0.571283642596299
+TF-IDF of the PT names,Myocarditis,6,Hypersensitivity pneumonitis,0.5685751151957574
+TF-IDF of the PT names,Myocarditis,7,Pericarditis constrictive,0.5210090946317791
+TF-IDF of the PT names,Myocarditis,8,Pericarditis,0.5126095586141847
+TF-IDF of the PT names,Myocarditis,9,Eosinophilic fasciitis,0.48603447975074804
+TF-IDF of the PT names,Myocarditis,10,Viral mutation identified,0.4788116963745078
+TF-IDF of the PT names,Cardiac failure,1,Cardiac failure congestive,0.9998956838541841
+TF-IDF of the PT names,Cardiac failure,2,Cardiac failure high output,0.9746778555113096
+TF-IDF of the PT names,Cardiac failure,3,Congestive hepatopathy,0.965591405420825
+TF-IDF of the PT names,Cardiac failure,4,Cardiac failure chronic,0.8792254345478066
+TF-IDF of the PT names,Cardiac failure,5,Cardiac failure acute,0.8740394032173281
+TF-IDF of the PT names,Cardiac failure,6,Cardiac murmur,0.7052227489367568
+TF-IDF of the PT names,Cardiac failure,7,Cardiac myxoma,0.7052155000683342
+TF-IDF of the PT names,Cardiac failure,8,Cardiac amyloidosis,0.7040820361632018
+TF-IDF of the PT names,Cardiac failure,9,Ultrafiltration failure,0.7038689123340144
+TF-IDF of the PT names,Cardiac failure,10,Virologic failure,0.703868332925724
+TF-IDF of the PT names,Atrial fibrillation,1,Atrial flutter,0.9961683064614495
+TF-IDF of the PT names,Atrial fibrillation,2,Atrial tachycardia,0.9325450110571997
+TF-IDF of the PT names,Atrial fibrillation,3,Right atrial dilatation,0.8972270148095618
+TF-IDF of the PT names,Atrial fibrillation,4,Atrial septal defect,0.8907857737591531
+TF-IDF of the PT names,Atrial fibrillation,5,Dilatation atrial,0.8758072197700181
+TF-IDF of the PT names,Atrial fibrillation,6,Right atrial enlargement,0.8749231505389252
+TF-IDF of the PT names,Atrial fibrillation,7,Left atrial dilatation,0.8724904215207925
+TF-IDF of the PT names,Atrial fibrillation,8,Left atrial enlargement,0.8682178934326409
+TF-IDF of the PT names,Atrial fibrillation,9,Atrial enlargement,0.8485771503853805
+TF-IDF of the PT names,Atrial fibrillation,10,Atrial septal defect repair,0.8312571444153589
+TF-IDF of the PT names,Hypertension,1,Essential hypertension,0.9996959090306935
+TF-IDF of the PT names,Hypertension,2,Accelerated hypertension,0.9991780895402376
+TF-IDF of the PT names,Hypertension,3,Gestational hypertension,0.9988170935356417
+TF-IDF of the PT names,Hypertension,4,Labile hypertension,0.998109902710349
+TF-IDF of the PT names,Hypertension,5,Orthostatic hypertension,0.9971234236875172
+TF-IDF of the PT names,Hypertension,6,Portal hypertension,0.9943623136022615
+TF-IDF of the PT names,Hypertension,7,Secondary hypertension,0.9918728362991001
+TF-IDF of the PT names,Hypertension,8,Essential thrombocythaemia,0.9775806619946921
+TF-IDF of the PT names,Hypertension,9,Non-cirrhotic portal hypertension,0.9712383238384351
+TF-IDF of the PT names,Hypertension,10,White coat hypertension,0.9601245946456312
+TF-IDF of the PT names,Electrocardiogram QT prolonged,1,Electrocardiogram QRS complex prolonged,0.9933608412107913
+TF-IDF of the PT names,Electrocardiogram QT prolonged,2,Electrocardiogram QT shortened,0.9744660592734506
+TF-IDF of the PT names,Electrocardiogram QT prolonged,3,Electrocardiogram QRS complex shortened,0.9674483824010782
+TF-IDF of the PT names,Electrocardiogram QT prolonged,4,Electrocardiogram PR shortened,0.9660095286088439
+TF-IDF of the PT names,Electrocardiogram QT prolonged,5,Electrocardiogram PR prolongation,0.9348649939924041
+TF-IDF of the PT names,Electrocardiogram QT prolonged,6,Electrocardiogram repolarisation abnormality,0.9205895474350921
+TF-IDF of the PT names,Electrocardiogram QT prolonged,7,Electrocardiogram change,0.9066348585762996
+TF-IDF of the PT names,Electrocardiogram QT prolonged,8,Electrocardiogram ST segment elevation,0.9024598071391148
+TF-IDF of the PT names,Electrocardiogram QT prolonged,9,Electrocardiogram T wave inversion,0.8920159796522995
+TF-IDF of the PT names,Electrocardiogram QT prolonged,10,Electrocardiogram T wave peaked,0.8920159692227398
+TF-IDF of the PT names,Pulmonary embolism,1,Septic pulmonary embolism,0.9884785823735593
+TF-IDF of the PT names,Pulmonary embolism,2,Pulmonary cavitation,0.8205518326071277
+TF-IDF of the PT names,Pulmonary embolism,3,Pulmonary eosinophilia,0.8181639541228849
+TF-IDF of the PT names,Pulmonary embolism,4,Pulmonary resection,0.8117216126484257
+TF-IDF of the PT names,Pulmonary embolism,5,Pulmonary blastomycosis,0.8113704507654782
+TF-IDF of the PT names,Pulmonary embolism,6,Pulmonary lymphomatoid granulomatosis,0.8111501232710043
+TF-IDF of the PT names,Pulmonary embolism,7,Pulmonary hypoplasia,0.8074248677685267
+TF-IDF of the PT names,Pulmonary embolism,8,Pulmonary histoplasmosis,0.8070160447809944
+TF-IDF of the PT names,Pulmonary embolism,9,Pulmonary calcification,0.8068837564651705
+TF-IDF of the PT names,Pulmonary embolism,10,Pulmonary granuloma,0.8061479497883359
+TF-IDF of the PT names,Myocardial infarction,1,Thalamic infarction,0.9755051406452158
+TF-IDF of the PT names,Myocardial infarction,2,Lacunar infarction,0.9754884059797901
+TF-IDF of the PT names,Myocardial infarction,3,Infarction,0.9753836581454433
+TF-IDF of the PT names,Myocardial infarction,4,Basal ganglia infarction,0.9743981408990932
+TF-IDF of the PT names,Myocardial infarction,5,Cerebellar infarction,0.9719095237042922
+TF-IDF of the PT names,Myocardial infarction,6,Splenic infarction,0.9066686767243464
+TF-IDF of the PT names,Myocardial infarction,7,Acute myocardial infarction,0.8508384714582827
+TF-IDF of the PT names,Myocardial infarction,8,Adrenal infarction,0.8101059399426718
+TF-IDF of the PT names,Myocardial infarction,9,Bone infarction,0.7410346297136615
+TF-IDF of the PT names,Myocardial infarction,10,Haemorrhagic infarction,0.7403699875387695
+TF-IDF of the PT names,Immune-mediated myocarditis,1,Immune-mediated pericarditis,0.9953586049654253
+TF-IDF of the PT names,Immune-mediated myocarditis,2,Immune-mediated hypophysitis,0.9939484656986209
+TF-IDF of the PT names,Immune-mediated myocarditis,3,Immune-mediated hypopituitarism,0.9939115436031807
+TF-IDF of the PT names,Immune-mediated myocarditis,4,Immune-mediated endocrinopathy,0.9939110570297501
+TF-IDF of the PT names,Immune-mediated myocarditis,5,Immune-mediated mucositis,0.9939110564605284
+TF-IDF of the PT names,Immune-mediated myocarditis,6,Immune-mediated hyperthyroidism,0.9938476613344887
+TF-IDF of the PT names,Immune-mediated myocarditis,7,Immune-mediated uveitis,0.9929151581794999
+TF-IDF of the PT names,Immune-mediated myocarditis,8,Immune-mediated cholangitis,0.9917679237727923
+TF-IDF of the PT names,Immune-mediated myocarditis,9,Immune-mediated thyroiditis,0.990449290449297
+TF-IDF of the PT names,Immune-mediated myocarditis,10,Immune-mediated nephritis,0.9902992887227791

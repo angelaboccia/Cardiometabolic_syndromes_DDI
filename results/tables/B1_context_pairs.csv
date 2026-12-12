@@ -1,0 +1,4 @@
+sampling,target PTs,contexts,distinct pairs,co-occurrences
+reaction2drug,7410,2395,919004,11999330
+reaction2reaction,7410,7410,3317472,33314614
+reaction2all,7410,9805,4236476,45313944

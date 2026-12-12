@@ -1,0 +1,9 @@
+step,n
+DEMO rows (all quarters),1241087
+distinct PRIMARYIDs,1241087
+cases reported in > 1 version,66393
+cases spanning > 1 quarter,66391
+after keeping the latest version,1171145
+after removing deleted cases,1169391
+suspect/interacting drug rows,2090797
+reaction rows,3731197

@@ -1,0 +1,18 @@
+## Prerequisites & Data Requirements
+
+To run this notebook, you must upload the following files from **MedDRA version 29.1**:
+
+- `mdhrie.asc` (MedDRA hierarchy file)
+- `pt.asc` (Preferred Terms file)
+- `llt.asc` (Lowest Level Terms file)
+
+### Data Availability Notice
+
+These MedDRA 29.1 files are **not included** in this repository and will not be released publicly because they are covered by an institutional licensing agreement. Please supply your own licensed copies of these files before running the notebook.
+
+## Usage
+
+1. Obtain the `mdhrie`, `pt`, and `llt` files from your licensed MedDRA 29.1 distribution.
+2. Upload or place them in the input directory expected by the notebook.
+3. Update the file paths in the configuration section of the notebook if needed.
+4. Run the notebook from top to bottom.

@@ -1,0 +1,7 @@
+model,clusters,with >= 3 CV PTs,CV-enriched,CV PTs in noise,highest oncology RR
+NSG-reaction2drug,77,45,13,41%,5.4 (C76)
+NSG-reaction2reaction,87,43,7,35%,5.2 (C77)
+NSG-reaction2all,82,45,16,34%,5.1 (C56)
+NTX-reaction2drug,103,59,10,42%,7.9 (C66)
+NTX-reaction2reaction,80,37,7,30%,7.8 (C38)
+NTX-reaction2all,90,50,12,34%,5.5 (C32)

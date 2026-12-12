@@ -1,0 +1,11 @@
+item,file,status,MB,md5
+FAERS 2026Q1,faers_ascii_2026q1.zip,downloaded from FDA,64.1,9543943131be84ffb2c905308d6f0f15
+FAERS 2026Q2,faers_ascii_2026q2.zip,downloaded from FDA,63.2,9d19356a6603efad252c5506ed81b539
+FAERS 2026Q3,faers_ascii_2026q3.zip,downloaded from FDA,62.6,327b8529e344ec5222b6bc359059ba61
+FAERS 2026Q4,,"not available (not yet released, or download blocked)",,
+MedDRA PT file,pt.asc,present,1.44,b639cab1e8e110186e3e19c7697d5af8
+MedDRA LLT file,llt.asc,present,5.32,b70f0731cd098f2ff5934e3d318a77b3
+MedDRA hierarchy file,mdhier.asc,present,7.95,f8fc9e98eb37084b756f0f325688c484
+"SMQ workbook (columns SMQ, SMQ_level1, sub_SMQ, NB, Criteria, pt, code)",Cardiometabolic_SMQ_PT.xlsx,present,0.12,ab2816c21a9ce0189e997561b37685e9
+"oncology drug list (columns ingredient, oncology_class)",oncology_drug_list.xlsx,present,0.01,c825bd683b13801386581926b0bdbdec
+"label-based drug–event reference (columns ingredient, pt [, label])",,optional — not provided,,

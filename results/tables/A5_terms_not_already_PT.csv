@@ -1,0 +1,51 @@
+reaction string,mapped PT,type
+Blood creatine increased,Creatine increased,LLT -> PT
+Drug ineffective for unapproved indication,Product ineffective for unapproved use,LLT -> PT
+Blood creatine phosphokinase increased,Creatine kinase increased,LLT -> PT
+Serum procollagen type I N-terminal propeptide decreased,Procollagen type I N-terminal propeptide decreased,LLT -> PT
+Serum procollagen type I N-terminal propeptide increased,Procollagen type I N-terminal propeptide increased,LLT -> PT
+Blood creatine phosphokinase MB increased,Creatine kinase MB increased,LLT -> PT
+Colon operation,Large intestine operation,LLT -> PT
+Retinal tear,Retinal break,LLT -> PT
+Reactive perforating collagenosis,Acquired perforating dermatosis,LLT -> PT
+Blood creatine phosphokinase abnormal,Creatine kinase abnormal,LLT -> PT
+Blood 25-hydroxycholecalciferol decreased,Vitamin D decreased,LLT -> PT
+Parainfluenzae virus infection,Parainfluenzae virus infection,unmapped
+Pneumonia parainfluenzae viral,Pneumonia parainfluenzae viral,unmapped
+Blood creatine decreased,Creatine decreased,LLT -> PT
+Failed back surgery syndrome,Persistent spinal pain syndrome,LLT -> PT
+Chorioretinitis,Posterior uveitis,LLT -> PT
+Iridocyclitis,Anterior uveitis,LLT -> PT
+Blood creatine phosphokinase decreased,Creatine kinase decreased,LLT -> PT
+Intestinal villi atrophy,Intestinal mucosal atrophy,LLT -> PT
+Blood creatine phosphokinase,Creatine kinase,LLT -> PT
+Varicose veins sublingual,Oral varices,LLT -> PT
+Blood creatine abnormal,Creatine abnormal,LLT -> PT
+Acute vestibular syndrome,Vestibular syndrome,LLT -> PT
+Dental bone graft,Alveolar bone reconstruction,LLT -> PT
+Portal vein embolisation,Liver venous deprivation procedure,LLT -> PT
+Illicit prescription attainment,Prescription fraud,LLT -> PT
+Penile abscess,Genital abscess male,LLT -> PT
+"Blood 1,25-dihydroxycholecalciferol decreased",Vitamin D decreased,LLT -> PT
+Cough decreased,Cough,LLT -> PT
+Pulmonary septal thickening,Interstitial lung thickening,LLT -> PT
+Therapeutic product ineffective for unapproved indication,Product ineffective for unapproved use,LLT -> PT
+Prescription form tampering,Prescription fraud,LLT -> PT
+Transfusion related complication,Transfusion related complication,unmapped
+Blood creatine,Creatine test,LLT -> PT
+Noninfective bronchitis,Bronchial inflammation,LLT -> PT
+CSWS syndrome,Developmental and epileptic encephalopathy with spike-and-wave activation in sleep,LLT -> PT
+Gleich's syndrome,Episodic angioedema with eosinophilia,LLT -> PT
+Dressler's syndrome,Post-cardiac injury syndrome,LLT -> PT
+"Blood 1,25-dihydroxycholecalciferol increased",Vitamin D increased,LLT -> PT
+Arrhythmogenic right ventricular dysplasia,Arrhythmogenic cardiomyopathy,LLT -> PT
+Airway patency device insertion,Airway device insertion,LLT -> PT
+Blood 25-hydroxycholecalciferol increased,Vitamin D increased,LLT -> PT
+Blood 25-hydroxycholecalciferol,Vitamin D,LLT -> PT
+Sleep related hypermotor epilepsy,Sleep related hypermotor epilepsy,unmapped
+Dosing error,Wrong dose,LLT -> PT
+Wrong technique in product usage process performed in error,Wrong technique in product usage process,LLT -> PT
+Neurilemmoma benign,Schwannoma,LLT -> PT
+Fibroadenomatoid mastopathy,Fibrocystic breast disease,LLT -> PT
+Spiritual experience,Psychedelic associated experience,LLT -> PT
+Rhinophyma,Phymatous rosacea,LLT -> PT

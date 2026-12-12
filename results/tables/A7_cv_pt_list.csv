@@ -1,0 +1,2179 @@
+PT,narrow
+Abdominal wall haematoma,True
+Abdominal wall haemorrhage,True
+Abdominal wall oedema,True
+Abnormal clotting factor,False
+Abnormal loss of weight,False
+Abnormal menstrual clots,True
+Abnormal precordial movement,False
+Abnormal uterine bleeding,True
+Abnormal weight gain,False
+Abnormal withdrawal bleeding,True
+Accelerated hypertension,True
+Accelerated idioventricular rhythm,True
+Accessory cardiac pathway,True
+Achenbach syndrome,True
+Acidosis,False
+Acquired Von Willebrand's disease,False
+Acquired arteriovenous malformation,True
+Acquired dysfibrinogenaemia,False
+Acquired factor IX deficiency,False
+Acquired factor V deficiency,False
+Acquired factor VIII deficiency,False
+Acquired factor XI deficiency,False
+Acquired generalised lipodystrophy,True
+Acquired haemophilia,False
+Acquired mixed hyperlipidaemia,True
+Acquired vascular malformation cerebral,True
+Activated partial thromboplastin time abnormal,False
+Activated partial thromboplastin time prolonged,False
+Activated partial thromboplastin time ratio abnormal,False
+Activated partial thromboplastin time ratio fluctuation,False
+Activated partial thromboplastin time ratio increased,False
+Acute aortic syndrome,True
+Acute cardiac event,True
+Acute coronary syndrome,True
+Acute haemorrhagic leukoencephalitis,True
+Acute haemorrhagic oedema of infancy,True
+Acute haemorrhagic ulcerative colitis,True
+Acute left ventricular failure,True
+Acute myocardial infarction,True
+Acute oedema/cutaneous distension syndrome,True
+Acute pulmonary oedema,True
+Acute right ventricular failure,True
+Adams-Stokes syndrome,True
+Adiponectin decreased,False
+Administration site bruise,True
+Administration site haematoma,True
+Administration site haemorrhage,True
+Administration site joint effusion,True
+Administration site oedema,True
+Administration site phlebitis,False
+Administration site swelling,True
+Administration site thrombosis,True
+Administration site vasculitis,True
+Adrenal haematoma,True
+Adrenal haemorrhage,True
+Adrenal infarction,True
+Adrenal thrombosis,True
+Agnosia,False
+Agonal rhythm,True
+Aldosterone urine abnormal,False
+Aldosterone urine increased,False
+Alien limb syndrome,False
+Alkalinuria,False
+Alkalosis hypokalaemic,True
+Alpha hydroxybutyric acid increased,True
+Altered state of consciousness,False
+Amaurosis,True
+Amaurosis fugax,True
+Amyloid related imaging abnormalities,True
+Amyloid related imaging abnormality-microhaemorrhages and haemosiderin deposits,True
+Amyloid related imaging abnormality-oedema/effusion,True
+Anal fissure haemorrhage,True
+Anal haemorrhage,True
+Anal ulcer haemorrhage,True
+Anastomotic haemorrhage,True
+Anastomotic ulcer haemorrhage,True
+Andersen-Tawil syndrome,True
+Aneurysm ruptured,True
+Aneurysm thrombosis,True
+Angina bullosa haemorrhagica,True
+Angina pectoris,True
+Angina unstable,True
+Anginal equivalent,True
+Angiogram abnormal,True
+Angiogram cerebral abnormal,True
+Angiogram peripheral abnormal,True
+Angiogram pulmonary abnormal,False
+Angioplasty,True
+Angiostomy,True
+Angiotensin I abnormal,False
+Angiotensin I increased,False
+Angiotensin II abnormal,False
+Angiotensin II increased,False
+Angiotensin II receptor type 1 antibody positive,False
+Angiotensin converting enzyme abnormal,False
+Angiotensin converting enzyme increased,False
+Anomalous atrioventricular excitation,True
+Anorectal varices haemorrhage,True
+Anti factor IX antibody positive,False
+Anti factor V antibody positive,False
+Anti factor VII antibody positive,False
+Anti factor VIII antibody positive,False
+Anti factor X activity abnormal,False
+Anti factor X activity increased,False
+Anti factor X antibody positive,False
+Anti factor XI antibody positive,False
+Anti factor XII antibody positive,False
+Anti-GAD antibody positive,False
+Anti-IA2 antibody positive,False
+Anti-glomerular basement membrane disease,False
+Anti-insulin antibody increased,False
+Anti-insulin antibody positive,False
+Anti-insulin receptor antibody increased,False
+Anti-insulin receptor antibody positive,False
+Anti-islet cell antibody positive,False
+Anti-neutrophil cytoplasmic antibody positive vasculitis,True
+Anti-zinc transporter 8 antibody positive,False
+Antibody test abnormal,False
+Antibody test positive,False
+Anticoagulant-related nephropathy,True
+Antidiuretic hormone abnormality,True
+Antineutrophil cytoplasmic antibody increased,False
+Antineutrophil cytoplasmic antibody positive,False
+Antiphospholipid syndrome,True
+Antiplatelet reversal therapy,True
+Antithrombin III abnormal,False
+Antithrombin III increased,False
+Aortic aneurysm rupture,True
+Aortic aneurysm thrombosis,True
+Aortic bypass,True
+Aortic dissection rupture,True
+Aortic embolus,True
+Aortic intramural haematoma,True
+Aortic perforation,True
+Aortic rupture,True
+Aortic surgery,True
+Aortic thrombosis,True
+Aortitis,True
+Aortogram abnormal,True
+Aphasia,False
+Apolipoprotein B/Apolipoprotein A-1 ratio increased,True
+Apolipoprotein C-III increased,True
+Aponeurosis contusion,True
+Application site bruise,True
+Application site haematoma,True
+Application site haemorrhage,True
+Application site joint effusion,True
+Application site joint swelling,True
+Application site oedema,True
+Application site phlebitis,False
+Application site purpura,True
+Application site swelling,True
+Application site thrombosis,True
+Application site vasculitis,True
+Arrhythmia,True
+Arrhythmia induced cardiomyopathy,True
+Arrhythmia neonatal,True
+Arrhythmia supraventricular,True
+Arrhythmic storm,True
+Arrhythmogenic cardiomyopathy,True
+Arterectomy,True
+Arterectomy with graft replacement,True
+Arterial angioplasty,True
+Arterial bypass operation,True
+Arterial graft,True
+Arterial haemorrhage,True
+Arterial intramural haematoma,True
+Arterial occlusive disease,True
+Arterial perforation,True
+Arterial recanalisation procedure,True
+Arterial revascularisation,True
+Arterial rupture,True
+Arterial stent insertion,True
+Arterial therapeutic procedure,True
+Arterial thrombosis,True
+Arteriogram abnormal,True
+Arteriogram carotid abnormal,True
+Arteriogram coronary abnormal,False
+Arteriosclerosis coronary artery,True
+Arteriospasm coronary,True
+Arteriotomy,True
+Arteriovenous fistula occlusion,True
+Arteriovenous fistula site haematoma,True
+Arteriovenous fistula site haemorrhage,True
+Arteriovenous fistula thrombosis,True
+Arteriovenous graft site haematoma,True
+Arteriovenous graft site haemorrhage,True
+Arteriovenous graft thrombosis,True
+Arteriovenous malformation clipping,True
+Arteritis,True
+Arteritis coronary,True
+Artificial blood vessel occlusion,True
+Artificial heart implant,False
+Ascites,True
+Aseptic cavernous sinus thrombosis,True
+Asomatognosia,False
+Astringent therapy,True
+Atherectomy,True
+Atherogenic index of plasma abnormal,True
+Atherogenic index of plasma decreased,True
+Atherogenic index of plasma increased,True
+Atherosclerotic plaque rupture,True
+Atrial appendage closure,True
+Atrial appendage resection,True
+Atrial conduction time prolongation,True
+Atrial enlargement,False
+Atrial escape rhythm,True
+Atrial fibrillation,True
+Atrial fibrillation conversion pause,True
+Atrial flutter,True
+Atrial natriuretic peptide abnormal,False
+Atrial natriuretic peptide increased,False
+Atrial parasystole,True
+Atrial pressure increased,False
+Atrial rupture,True
+Atrial septostomy,False
+Atrial standstill,True
+Atrial tachycardia,True
+Atrial thrombosis,True
+Atrioventricular block,True
+Atrioventricular block complete,True
+Atrioventricular block first degree,True
+Atrioventricular block second degree,True
+Atrioventricular conduction time shortened,True
+Atrioventricular dissociation,True
+Atrioventricular node dispersion,True
+Atrioventricular node dysfunction,True
+Auricular haematoma,True
+Autoimmune heparin-induced thrombocytopenia,True
+Autoimmune hyperlipidaemia,True
+Autoimmune myocarditis,True
+Autoimmune pericarditis,True
+Autoimmune vasculitis,True
+Axillary vein thrombosis,True
+BRASH syndrome,True
+Balint's syndrome,True
+Banti's syndrome,False
+Basal ganglia haematoma,True
+Basal ganglia haemorrhage,True
+Basal ganglia infarction,True
+Basal ganglia stroke,True
+Baseline foetal heart rate variability disorder,False
+Basilar artery aneurysm,True
+Basilar artery occlusion,True
+Basilar artery perforation,True
+Basilar artery thrombosis,True
+Behcet's syndrome,True
+Bendopnoea,False
+Benedikt's syndrome,True
+Bezold-Jarisch reflex,False
+Bifascicular block,True
+Biopsy heart abnormal,False
+Biopsy pericardium abnormal,False
+Bladder tamponade,True
+Bleeding time abnormal,False
+Bleeding time prolonged,False
+Bleeding varicose vein,True
+Blindness transient,True
+"Blood 1,5-anhydroglucitol decreased",True
+Blood aldosterone abnormal,False
+Blood aldosterone increased,False
+Blood antidiuretic hormone abnormal,True
+Blood antidiuretic hormone increased,True
+Blood blister,True
+Blood brain barrier defect,False
+Blood catecholamines abnormal,False
+Blood catecholamines increased,False
+Blood cholesterol abnormal,True
+Blood cholesterol decreased,True
+Blood cholesterol esterase increased,True
+Blood cholesterol increased,True
+Blood electrolytes abnormal,False
+Blood electrolytes decreased,False
+Blood fibrinogen abnormal,False
+Blood fibrinogen decreased,False
+Blood glucose abnormal,False
+Blood glucose fluctuation,False
+Blood glucose increased,True
+Blood insulin abnormal,False
+Blood insulin decreased,False
+Blood lactic acid increased,False
+Blood loss anaemia,True
+Blood osmolarity abnormal,False
+Blood osmolarity decreased,False
+Blood osmolarity increased,False
+Blood potassium abnormal,True
+Blood potassium decreased,True
+Blood pressure abnormal,False
+Blood pressure ambulatory abnormal,False
+Blood pressure ambulatory increased,True
+Blood pressure diastolic abnormal,False
+Blood pressure diastolic increased,True
+Blood pressure fluctuation,False
+Blood pressure inadequately controlled,True
+Blood pressure increased,True
+Blood pressure management,True
+Blood pressure orthostatic abnormal,False
+Blood pressure orthostatic increased,True
+Blood pressure systolic abnormal,False
+Blood pressure systolic increased,True
+Blood sodium abnormal,True
+Blood sodium decreased,True
+Blood thrombin abnormal,False
+Blood thrombin decreased,False
+Blood thromboplastin abnormal,False
+Blood thromboplastin decreased,False
+Blood triglycerides abnormal,True
+Blood triglycerides decreased,True
+Blood triglycerides increased,True
+Blood urine,True
+Blood urine present,True
+Blood viscosity increased,False
+Bloody discharge,True
+Bloody peritoneal effluent,True
+Body mass index decreased,False
+Body mass index increased,False
+Bone contusion,True
+Bone infarction,True
+Bone marrow haemorrhage,True
+Bone marrow oedema,True
+Bone marrow oedema syndrome,True
+Bone swelling,True
+Brachiocephalic arteriosclerosis,True
+Brachiocephalic artery occlusion,True
+Brachiocephalic artery stenosis,True
+Brachiocephalic vein occlusion,True
+Brachiocephalic vein thrombosis,True
+Bradyarrhythmia,True
+Bradycardia,False
+Bradycardia foetal,False
+Bradycardia neonatal,False
+Brain contusion,True
+Brain hypoxia,True
+Brain injury,False
+Brain natriuretic peptide abnormal,False
+Brain natriuretic peptide increased,False
+Brain oedema,True
+Brain stem embolism,True
+Brain stem haematoma,True
+Brain stem haemorrhage,True
+Brain stem infarction,True
+Brain stem ischaemia,True
+Brain stem microhaemorrhage,True
+Brain stem stroke,True
+Brain stem thrombosis,True
+Brain stent insertion,True
+Breast haematoma,True
+Breast haemorrhage,True
+Broad ligament haematoma,True
+Bronchial haemorrhage,True
+Bronchial oedema,True
+Bronchial varices haemorrhage,True
+Brugada syndrome,True
+Budd-Chiari syndrome,True
+Bullous haemorrhagic dermatosis,True
+Bundle branch block,True
+Bundle branch block bilateral,True
+Bundle branch block left,True
+Bundle branch block right,True
+Bursal haematoma,True
+CADASIL,True
+CARASIL syndrome,True
+CSF bilirubin positive,True
+CSF red blood cell count positive,False
+Capillaritis,True
+Capillary fragility abnormal,False
+Capillary fragility increased,False
+Capillary leak syndrome,True
+Capillary permeability increased,False
+Capsular warning syndrome,True
+Carbon dioxide combining power abnormal,False
+Carbon dioxide combining power decreased,False
+Cardiac allograft vasculopathy,False
+Cardiac arrest,False
+Cardiac arrest neonatal,False
+Cardiac assistance device user,False
+Cardiac asthma,True
+Cardiac cephalgia,True
+Cardiac cirrhosis,False
+Cardiac contractility decreased,False
+Cardiac contractility modulation therapy,False
+Cardiac contusion,True
+Cardiac death,False
+Cardiac device implantation,False
+Cardiac device reprogramming,False
+Cardiac dysfunction,False
+Cardiac failure,True
+Cardiac failure acute,True
+Cardiac failure chronic,True
+Cardiac failure congestive,True
+Cardiac failure high output,True
+Cardiac fibrillation,True
+Cardiac flutter,True
+Cardiac index decreased,False
+Cardiac murmur,False
+Cardiac output decreased,False
+Cardiac perfusion defect,True
+Cardiac pharmacologic stress test abnormal,False
+Cardiac resynchronisation therapy,False
+Cardiac stress test abnormal,False
+Cardiac tamponade,False
+Cardiac telemetry abnormal,False
+Cardiac ventricular scarring,False
+Cardiac ventricular thrombosis,True
+Cardiac ventriculogram abnormal,False
+Cardiac ventriculogram left abnormal,False
+Cardiac ventriculogram right abnormal,True
+Cardio-respiratory arrest,False
+Cardio-respiratory arrest neonatal,False
+Cardio-respiratory distress,False
+Cardiogenic shock,True
+Cardiohepatic syndrome,True
+Cardiomegaly,False
+Cardiopulmonary exercise test abnormal,False
+Cardiopulmonary failure,True
+Cardiorenal syndrome,True
+Cardiothoracic ratio increased,False
+Cardiovascular event prophylaxis,False
+Carditis,True
+Carotid aneurysm rupture,True
+Carotid angioplasty,True
+Carotid arterial embolus,True
+Carotid arteriosclerosis,True
+Carotid artery aneurysm,True
+Carotid artery bypass,True
+Carotid artery compression,False
+Carotid artery disease,True
+Carotid artery dissection,True
+Carotid artery dolichoectasia,False
+Carotid artery insufficiency,True
+Carotid artery occlusion,True
+Carotid artery perforation,True
+Carotid artery pseudoaneurysm,True
+Carotid artery restenosis,True
+Carotid artery stenosis,True
+Carotid artery stent insertion,True
+Carotid artery stent removal,True
+Carotid artery thrombosis,True
+Carotid blowout syndrome,True
+Carotid endarterectomy,True
+Carotid pulse decreased,False
+Carotid revascularisation,True
+Catecholamine crisis,True
+Catecholamines urine abnormal,False
+Catecholamines urine increased,False
+Catheter directed thrombolysis,True
+Catheter site bruise,True
+Catheter site haematoma,True
+Catheter site haemorrhage,True
+Catheter site oedema,True
+Catheter site phlebitis,False
+Catheter site thrombosis,True
+Catheterisation venous,True
+Cavernous sinus thrombosis,True
+Central bradycardia,False
+Central nervous system haemorrhage,True
+Central nervous system vasculitis,True
+Central obesity,False
+Central pain syndrome,False
+Central venous catheterisation,True
+Central venous pressure increased,True
+Cephalhaematoma,True
+Cephalhaematoma excision,True
+Cerebellar artery occlusion,True
+Cerebellar artery thrombosis,True
+Cerebellar atherosclerosis,True
+Cerebellar embolism,True
+Cerebellar haematoma,True
+Cerebellar haemorrhage,True
+Cerebellar infarction,True
+Cerebellar ischaemia,True
+Cerebellar microhaemorrhage,True
+Cerebellar stroke,True
+Cerebral amyloid angiopathy,False
+Cerebral aneurysm perforation,True
+Cerebral aneurysm ruptured syphilitic,True
+Cerebral angioplasty,True
+Cerebral arteriosclerosis,True
+Cerebral arteriovenous malformation haemorrhagic,True
+Cerebral arteritis,True
+Cerebral artery embolism,True
+Cerebral artery occlusion,True
+Cerebral artery perforation,True
+Cerebral artery restenosis,True
+Cerebral artery stenosis,True
+Cerebral artery stent insertion,True
+Cerebral artery thrombosis,True
+Cerebral bypass surgery,True
+Cerebral capillary telangiectasia,True
+Cerebral cavernous malformation,True
+Cerebral circulatory failure,True
+Cerebral congestion,True
+Cerebral cyst haemorrhage,True
+Cerebral endovascular aneurysm repair,True
+Cerebral gas embolism,True
+Cerebral haematoma,True
+Cerebral haemorrhage,True
+Cerebral haemorrhage foetal,True
+Cerebral haemorrhage neonatal,True
+Cerebral haemosiderin deposition,False
+Cerebral hypoperfusion,True
+Cerebral infarction,True
+Cerebral infarction foetal,True
+Cerebral ischaemia,True
+Cerebral mass effect,True
+Cerebral microangiopathy,False
+Cerebral microembolism,True
+Cerebral microhaemorrhage,True
+Cerebral microinfarction,True
+Cerebral oedema management,True
+Cerebral reperfusion injury,True
+Cerebral revascularisation,True
+Cerebral septic infarct,True
+Cerebral small vessel ischaemic disease,True
+Cerebral thrombosis,True
+Cerebral vascular occlusion,True
+Cerebral vasoconstriction,True
+Cerebral venous sinus thrombosis,True
+Cerebral venous thrombosis,True
+Cerebral ventricular rupture,True
+Cerebrocardiac syndrome,False
+Cerebrospinal thrombotic tamponade,True
+Cerebrovascular accident,True
+Cerebrovascular accident prophylaxis,True
+Cerebrovascular arteriovenous malformation,True
+Cerebrovascular disorder,True
+Cerebrovascular insufficiency,True
+Cerebrovascular operation,True
+Cerebrovascular pseudoaneurysm,True
+Cerebrovascular stenosis,True
+Cervix haematoma uterine,True
+Cervix haemorrhage uterine,True
+Cervix oedema,True
+Charcot-Bouchard microaneurysms,True
+Chemical phlebitis,False
+Chest wall haematoma,True
+Chillblains,False
+Choroidal haematoma,True
+Choroidal haemorrhage,True
+Choroidal infarction,True
+Chronic atrial and intestinal dysrhythmia syndrome,True
+Chronic cerebrospinal venous insufficiency,True
+Chronic coronary syndrome,True
+Chronic gastrointestinal bleeding,True
+Chronic left ventricular failure,True
+Chronic myocarditis,True
+Chronic pigmented purpura,True
+Chronic right ventricular failure,True
+Chronotropic incompetence,True
+Ciliary body haemorrhage,True
+Circulating anticoagulant,False
+Circumoral swelling,True
+Claude's syndrome,True
+Clot retraction abnormal,False
+Clot retraction time prolonged,False
+Coagulation disorder neonatal,False
+Coagulation factor IX level abnormal,False
+Coagulation factor IX level decreased,False
+Coagulation factor V level abnormal,False
+Coagulation factor V level decreased,False
+Coagulation factor VII level abnormal,False
+Coagulation factor VII level decreased,False
+Coagulation factor VIII level abnormal,False
+Coagulation factor VIII level decreased,False
+Coagulation factor X level abnormal,False
+Coagulation factor X level decreased,False
+Coagulation factor XI level abnormal,False
+Coagulation factor XI level decreased,False
+Coagulation factor XII level abnormal,False
+Coagulation factor XII level decreased,False
+Coagulation factor XIII level abnormal,False
+Coagulation factor XIII level decreased,False
+Coagulation factor decreased,False
+Coagulation factor deficiency,False
+Coagulation factor level abnormal,False
+Coagulation time abnormal,False
+Coagulation time prolonged,False
+Coagulopathy,False
+Coeliac artery occlusion,True
+Cogan's syndrome,True
+Coital bleeding,True
+Collateral circulation,True
+Colonic haematoma,True
+Coma,False
+Combined pulmonary fibrosis and emphysema,False
+Commotio cordis,False
+Compression garment application,True
+Computerised tomogram heart abnormal,False
+Conduction disorder,True
+Congenital cerebrovascular anomaly,True
+Congenital hemiparesis,True
+Congenital supraventricular tachycardia,True
+Congestive hepatopathy,True
+Conjunctival haemorrhage,True
+Continuous glucose monitoring,False
+Contraception breakthrough bleeding,True
+Contusion,True
+Cor pulmonale,True
+Cor pulmonale acute,True
+Cor pulmonale chronic,True
+Corneal bleeding,True
+Coronary angioplasty,True
+Coronary arterial stent insertion,True
+Coronary artery bypass,True
+Coronary artery compression,True
+Coronary artery disease,True
+Coronary artery dissection,True
+Coronary artery embolism,True
+Coronary artery insufficiency,True
+Coronary artery occlusion,True
+Coronary artery reocclusion,True
+Coronary artery restenosis,True
+Coronary artery stenosis,True
+Coronary artery surgery,True
+Coronary artery thrombectomy,True
+Coronary artery thrombosis,True
+Coronary brachytherapy,True
+Coronary bypass stenosis,True
+Coronary bypass thrombosis,True
+Coronary endarterectomy,True
+Coronary no-reflow phenomenon,True
+Coronary ostial stenosis,True
+Coronary revascularisation,True
+Coronary sinus dilatation,True
+Coronary slow flow phenomenon,True
+Coronary steal syndrome,True
+Coronary vascular graft occlusion,True
+Coronary vascular graft stenosis,True
+Cortical hand stroke,True
+Creatine kinase MB abnormal,True
+Creatine kinase MB increased,True
+Creatine kinase abnormal,False
+Creatine kinase increased,False
+Cryoglobulinaemia,False
+Cryoglobulins present,False
+Cullen's sign,True
+Cushing's triad,True
+Cutaneous vasculitis,True
+Cyanosis central,False
+Cystitis haemorrhagic,True
+Cytotoxic oedema,True
+Deep dissecting haematoma,True
+Deep vein thrombosis,True
+Deep vein thrombosis postoperative,True
+Defect conduction intraventricular,True
+Dehydration,False
+Delayed ischaemic neurological deficit,True
+Depressed level of consciousness,False
+Device embolisation,True
+Device occlusion,True
+Device related thrombosis,True
+Diabetes complicating pregnancy,True
+Diabetes mellitus,True
+Diabetes mellitus inadequate control,True
+Diabetes with hyperosmolarity,True
+Diabetic arteritis,True
+Diabetic coma,True
+Diabetic coronary microangiopathy,True
+Diabetic dyslipidaemia,True
+Diabetic hepatopathy,True
+Diabetic hyperglycaemic coma,True
+Diabetic hyperosmolar coma,True
+Diabetic ketoacidosis,True
+Diabetic ketoacidotic hyperglycaemic coma,True
+Diabetic ketosis,True
+Diabetic metabolic decompensation,True
+Diabetic wound,True
+Diabulimia,False
+Dialysis induced hypertension,True
+Diarrhoea haemorrhagic,True
+Diastolic dysfunction,False
+Diastolic hyperaemia-free ratio,True
+Diastolic hypertension,True
+Diffuse vasculitis,True
+Dilatation ventricular,False
+Dilutional anaemia,True
+Dilutional coagulopathy,False
+Dipeptidyl peptidase IV increased,False
+Diplegia,True
+Directional Doppler flow tests abnormal,True
+Disseminated intravascular coagulation,True
+Disseminated intravascular coagulation in newborn,True
+Diuretic therapy,False
+Diverticulitis intestinal haemorrhagic,True
+Diverticulum intestinal haemorrhagic,True
+Dizziness exertional,False
+Dopamine decreased,False
+Duodenal ulcer haemorrhage,True
+Duodenitis haemorrhagic,True
+Dural arteriovenous fistula,True
+Durotomy procedure,True
+Dynamic cardiomyoplasty,False
+Dysarthria,False
+Dyskalaemia,True
+Dyslipidaemia,True
+Dyspnoea,False
+Dyspnoea at rest,False
+Dyspnoea exertional,False
+Dyspnoea paroxysmal nocturnal,False
+ECG P wave inverted,False
+ECG electrically inactive area,False
+ECG signs of myocardial infarction,False
+ECG signs of myocardial ischaemia,True
+Ear haemorrhage,True
+Early repolarisation syndrome,True
+Ecchymosis,True
+Echocardiogram abnormal,False
+Eclampsia,True
+Ectopic aldosterone secretion,False
+Ectopic antidiuretic hormone secretion,True
+Ectopic atrial rhythm,True
+Ectopic renin secretion,False
+Effusion,True
+Ejection fraction decreased,True
+Elastic vessel recoil complication,False
+Electrocardiogram P wave abnormal,False
+Electrocardiogram PR prolongation,True
+Electrocardiogram PR segment depression,False
+Electrocardiogram PR shortened,True
+Electrocardiogram Q wave abnormal,False
+Electrocardiogram QRS complex abnormal,False
+Electrocardiogram QRS complex alternans,True
+Electrocardiogram QRS complex prolonged,True
+Electrocardiogram QT interval abnormal,True
+Electrocardiogram QT prolonged,True
+Electrocardiogram RR interval abnormal,True
+Electrocardiogram RR interval prolonged,True
+Electrocardiogram RR interval shortened,True
+Electrocardiogram ST segment abnormal,False
+Electrocardiogram ST segment depression,False
+Electrocardiogram ST segment elevation,False
+Electrocardiogram ST-T change,False
+Electrocardiogram ST-T segment abnormal,False
+Electrocardiogram ST-T segment depression,False
+Electrocardiogram ST-T segment elevation,False
+Electrocardiogram T wave abnormal,False
+Electrocardiogram T wave amplitude decreased,False
+Electrocardiogram T wave amplitude increased,False
+Electrocardiogram T wave biphasic,False
+Electrocardiogram T wave inversion,False
+Electrocardiogram U wave inversion,True
+Electrocardiogram U wave present,True
+Electrocardiogram U-wave abnormality,True
+Electrocardiogram U-wave prominent,True
+Electrocardiogram abnormal,False
+Electrocardiogram ambulatory abnormal,False
+Electrocardiogram change,False
+Electrocardiogram delta waves abnormal,True
+Electrocardiogram epsilon wave present,True
+Electrocardiogram low voltage,False
+Electrocardiogram repolarisation abnormality,True
+Electrolyte substitution therapy,False
+Elephantiasis nostras verrucosa,True
+Embolia cutis medicamentosa,True
+Embolic cerebellar infarction,True
+Embolic cerebral infarction,True
+Embolic pneumonia,True
+Embolic stroke,True
+Embolism,True
+Embolism arterial,True
+Embolism venous,True
+Encephalitis haemorrhagic,True
+Endarterectomy,True
+Endocrine hypertension,True
+Enterocolitis haemorrhagic,True
+Eosinophilic granulomatosis with polyangiitis,True
+Eosinophilic myocarditis,True
+Epidural haemorrhage,True
+Epinephrine abnormal,False
+Epinephrine increased,False
+Epistaxis,True
+Erythema induratum,True
+Essential hypertension,True
+Ethanol gelation test positive,False
+Euglycaemic diabetic ketoacidosis,True
+Ewart's sign,True
+Exercise electrocardiogram abnormal,False
+Exercise test abnormal,False
+Exsanguination,True
+Extensive swelling of vaccinated limb,True
+External counterpulsation,True
+Extra-axial haemorrhage,True
+Extradural haematoma,True
+Extradural haematoma evacuation,True
+Extraischaemic cerebral haematoma,True
+Extrasystoles,True
+Extravasation blood,True
+Eye contusion,True
+Eye haematoma,True
+Eye haemorrhage,True
+Eye infarction,True
+Eyelid bleeding,True
+Eyelid contusion,True
+Eyelid haematoma,True
+Factor IX inhibition,False
+Factor VII activity decreased,False
+Factor VIII activity abnormal,False
+Factor VIII activity decreased,False
+Factor VIII inhibition,False
+Factor XII activity decreased,False
+Familial atrial fibrillation,True
+Familial high density lipoprotein deficiency,True
+Familial hypertriglyceridaemia,True
+Familial hypobetalipoproteinaemia,True
+Fascicular block,True
+Fat overload syndrome,True
+Fazekas scale abnormal,False
+Femoral artery embolism,True
+Femoral artery perforation,True
+Femoral vein perforation,True
+Fibrin D dimer decreased,False
+Fibrin D dimer increased,False
+Fibrin abnormal,False
+Fibrin decreased,False
+Fibrin degradation products,False
+Fibrin degradation products increased,False
+Fibrinogen degradation products increased,False
+Fibrinolysis abnormal,False
+Fibrinolysis increased,False
+Flood syndrome,True
+Fluid retention,True
+Fluorescence angiogram abnormal,True
+Foetal arrhythmia,True
+Foetal cardiac arrest,False
+Foetal cerebrovascular disorder,True
+Foetal heart rate acceleration abnormality,False
+Foetal heart rate deceleration abnormality,False
+Foetal heart rate disorder,True
+Foetal tachyarrhythmia,True
+Foetal vascular malperfusion,True
+Foetal-maternal haemorrhage,True
+Fothergill sign positive,True
+Foville syndrome,True
+Frederick's syndrome,True
+Frontal lobe stroke,True
+Fructosamine increased,True
+Fulminant type 1 diabetes mellitus,True
+Gallbladder haematoma,True
+Gallbladder oedema,True
+Gastric haemorrhage,True
+Gastric infarction,True
+Gastric occult blood positive,True
+Gastric ulcer haemorrhage,True
+"Gastric ulcer haemorrhage, obstructive",True
+Gastric varices haemorrhage,True
+Gastritis alcoholic haemorrhagic,True
+Gastritis haemorrhagic,True
+Gastroduodenal haemorrhage,True
+Gastrointestinal anastomotic haemorrhage,True
+Gastrointestinal haemorrhage,True
+Gastrointestinal oedema,True
+Gastrointestinal polyp haemorrhage,True
+Gastrointestinal ulcer haemorrhage,True
+Gastrointestinal vascular malformation haemorrhagic,True
+Gastrooesophageal haemorrhage,True
+Generalised oedema,True
+Genital contusion,True
+Genital haemorrhage,True
+Gestational diabetes,True
+Gestational hypertension,True
+Gestational oedema,True
+Giant cell arteritis,True
+Giant cell myocarditis,True
+Gingival bleeding,True
+Global longitudinal strain abnormal,False
+Glucose tolerance decreased,False
+Glucose tolerance impaired,True
+Glucose tolerance impaired in pregnancy,True
+Glucose tolerance test abnormal,False
+Glucose urine present,True
+Glycated albumin increased,True
+Glycated serum protein increased,True
+Glycosuria,True
+Glycosuria during pregnancy,True
+Glycosylated haemoglobin abnormal,True
+Glycosylated haemoglobin increased,True
+Goodpasture's syndrome,False
+Graft haemorrhage,True
+Graft thrombosis,True
+Granulomatosis with polyangiitis,True
+Gravitational oedema,True
+Grey Turner's sign,True
+HELLP syndrome,True
+Haemangioma rupture,True
+Haemarthrosis,True
+Haematemesis,True
+Haematochezia,True
+Haematocoele,True
+Haematocrit abnormal,False
+Haematocrit decreased,False
+Haematoma,True
+Haematoma evacuation,True
+Haematoma infection,True
+Haematoma muscle,True
+Haematosalpinx,True
+Haematospermia,True
+Haematotympanum,True
+Haematuria,True
+Haematuria traumatic,True
+Haemobilia,True
+Haemodilution,True
+Haemoglobin abnormal,False
+Haemoglobin decreased,False
+Haemoperitoneum,True
+Haemophilic arthropathy,True
+Haemophilic pseudotumour,True
+Haemoptysis,True
+Haemorrhage,True
+Haemorrhage coronary artery,True
+Haemorrhage foetal,True
+Haemorrhage in pregnancy,True
+Haemorrhage intracranial,True
+Haemorrhage neonatal,True
+Haemorrhage subcutaneous,True
+Haemorrhage subepidermal,True
+Haemorrhage urinary tract,True
+Haemorrhagic adrenal infarction,True
+Haemorrhagic arteriovenous malformation,True
+Haemorrhagic ascites,True
+Haemorrhagic breast cyst,True
+Haemorrhagic cerebellar infarction,True
+Haemorrhagic cerebral infarction,True
+Haemorrhagic cyst,True
+Haemorrhagic diathesis,True
+Haemorrhagic disease of newborn,True
+Haemorrhagic disorder,True
+Haemorrhagic erosive gastritis,True
+Haemorrhagic gastroenteritis,True
+Haemorrhagic hepatic cyst,True
+Haemorrhagic infarction,True
+Haemorrhagic intestinal infarction,True
+Haemorrhagic necrotic pancreatitis,True
+Haemorrhagic occlusive retinal vasculitis,True
+Haemorrhagic ovarian cyst,True
+Haemorrhagic pancreatic cyst,True
+Haemorrhagic stroke,True
+Haemorrhagic thyroid cyst,True
+Haemorrhagic transformation stroke,True
+Haemorrhagic tumour necrosis,True
+Haemorrhagic urticaria,True
+Haemorrhagic vasculitis,True
+Haemorrhoidal haemorrhage,True
+Haemorrhoids thrombosed,True
+Haemosiderin urine positive,False
+Haemostasis,True
+Haemothorax,True
+Heart alternation,True
+Heart and lung transplant,False
+Heart block congenital,True
+Heart failure with improved ejection fraction,True
+Heart failure with midrange ejection fraction,True
+Heart failure with preserved ejection fraction,True
+Heart failure with reduced ejection fraction,True
+Heart rate abnormal,False
+Heart rate decreased,False
+Heart rate increased,False
+Heart rate irregular,True
+Heart sounds abnormal,False
+Heart transplant,False
+Heart transplant failure,False
+Heart-lung transplant failure,False
+Heart-type fatty acid-binding protein increased,True
+Heat oedema,True
+Heavy menstrual bleeding,True
+Heidelberg classification,False
+Hemianaesthesia,True
+Hemiataxia,True
+Hemidysaesthesia,True
+Hemihyperaesthesia,True
+Hemihypoaesthesia,True
+Hemiparaesthesia,True
+Hemiparesis,True
+Hemiplegia,True
+Henoch-Schonlein purpura,True
+Henoch-Schonlein purpura nephritis,True
+Heparin-induced thrombocytopenia,True
+Hepatic artery embolism,True
+Hepatic artery haemorrhage,True
+Hepatic artery occlusion,True
+Hepatic artery thrombosis,True
+Hepatic haemangioma rupture,True
+Hepatic haematoma,True
+Hepatic haemorrhage,True
+Hepatic infarction,True
+Hepatic vascular thrombosis,True
+Hepatic vein dilatation,False
+Hepatic vein embolism,True
+Hepatic vein haemorrhage,True
+Hepatic vein occlusion,True
+Hepatic vein thrombosis,True
+Hepatogenous diabetes,True
+Hepatojugular reflux,True
+Hereditary haemorrhagic telangiectasia,True
+High density lipoprotein abnormal,True
+High density lipoprotein decreased,True
+High density lipoprotein increased,True
+Holiday heart syndrome,True
+Homans' sign positive,True
+Hunger,False
+Hunt and Hess scale,False
+Hydraemia,True
+Hydrothorax,True
+Hydrovarium,True
+Hyperaldosteronism,True
+Hypercholesterolaemia,True
+Hyperfibrinolysis,True
+Hypergammaglobulinaemic purpura of Waldenstrom,True
+Hyperglycaemia,True
+Hyperglycaemic crisis,True
+Hyperglycaemic hyperosmolar nonketotic syndrome,True
+Hyperglycaemic seizure,True
+Hyperglycaemic unconsciousness,True
+Hyperlactacidaemia,False
+Hyperlipidaemia,True
+Hypernatriuria,False
+Hyperosmolar state,False
+Hyperphagia,False
+Hypersensitivity myocarditis,True
+Hypersensitivity vasculitis,True
+Hypertension,True
+Hypertension neonatal,True
+Hypertensive angiopathy,True
+Hypertensive cardiomegaly,True
+Hypertensive cardiomyopathy,True
+Hypertensive cerebrovascular disease,True
+Hypertensive crisis,True
+Hypertensive emergency,True
+Hypertensive encephalopathy,True
+Hypertensive end-organ damage,True
+Hypertensive heart disease,True
+Hypertensive nephropathy,True
+Hypertensive urgency,True
+Hypertonia,False
+Hypertriglyceridaemia,True
+Hypertriglyceridaemic waist phenotype,True
+Hypervolaemia,True
+Hyphaema,True
+Hypo HDL cholesterolaemia,True
+Hypocoagulable state,False
+Hypofibrinogenaemia,False
+Hypoglycaemia,False
+Hypoinsulinaemia,False
+Hypoinsulinism,False
+Hypokalaemia,True
+Hypokalaemic nephropathy,True
+Hypokalaemic syndrome,True
+Hypomagnesaemia,True
+Hyponatraemia,True
+Hyponatraemic coma,True
+Hyponatraemic encephalopathy,True
+Hyponatraemic syndrome,True
+Hyponatriuria,False
+Hypoosmolar state,True
+Hypoprothrombinaemia,False
+Hypotension,False
+Hypothalamic obesity,False
+Hypothenar hammer syndrome,True
+Hypothrombinaemia,False
+Hypothromboplastinaemia,False
+Hypotriglyceridaemia,True
+Hypoventilation,False
+Hypoxia,False
+Hypoxic-ischaemic encephalopathy,True
+ISTH score for disseminated intravascular coagulation,False
+Ictal bradycardia syndrome,True
+Iliac artery embolism,True
+Iliac artery occlusion,True
+Iliac artery perforation,True
+Iliac artery rupture,True
+Iliac vein occlusion,True
+Iliac vein perforation,True
+Immune thrombocytopenia,True
+Immune-mediated myocarditis,True
+Immune-mediated pericarditis,True
+Immune-mediated vasculitis,True
+Impaired fasting glucose,True
+Impaired insulin secretion,False
+Implant site bruising,True
+Implant site haematoma,True
+Implant site haemorrhage,True
+Implant site oedema,True
+Implant site phlebitis,False
+Implant site swelling,True
+Implant site thrombosis,True
+Implantable cardiac monitor replacement,False
+Inadequate peritoneal dialysis,True
+Inappropriate antidiuretic hormone secretion,True
+Inappropriate sinus tachycardia,True
+Incision site haematoma,True
+Incision site haemorrhage,True
+Incision site oedema,True
+Incision site swelling,True
+Incision site vessel occlusion,True
+Incomplete atrial appendage closure,True
+Increased appetite,False
+Increased insulin requirement,False
+Increased tendency to bruise,True
+Increased ventricular afterload,False
+Increased ventricular preload,False
+Indeterminate glucose tolerance,False
+Induced abortion haemorrhage,True
+Infarction,True
+Inferior vena cava compression,True
+Inferior vena cava perforation,True
+Inferior vena cava syndrome,True
+Inferior vena caval occlusion,True
+Infusion site bruising,True
+Infusion site haematoma,True
+Infusion site haemorrhage,True
+Infusion site joint effusion,True
+Infusion site joint swelling,True
+Infusion site oedema,True
+Infusion site phlebitis,False
+Infusion site swelling,True
+Infusion site thrombosis,True
+Infusion site vasculitis,True
+Injection site bruising,True
+Injection site haematoma,True
+Injection site haemorrhage,True
+Injection site joint swelling,True
+Injection site oedema,True
+Injection site phlebitis,False
+Injection site swelling,True
+Injection site thrombosis,True
+Injection site vasculitis,True
+Inner ear infarction,True
+Instillation site bruise,True
+Instillation site haematoma,True
+Instillation site haemorrhage,True
+Instillation site oedema,True
+Instillation site thrombosis,True
+Insulin autoimmune syndrome,False
+Insulin resistance,True
+Insulin resistant diabetes,True
+Insulin therapy,False
+Insulin tolerance test abnormal,False
+Insulin-requiring type 2 diabetes mellitus,True
+Intermediate density lipoprotein decreased,True
+Intermediate density lipoprotein increased,True
+Intermenstrual bleeding,True
+Internal capsule infarction,True
+Internal carotid artery deformity,False
+Internal haemorrhage,True
+International normalised ratio abnormal,False
+International normalised ratio increased,False
+Interventricular septum leftward shift,True
+Intestinal haematoma,True
+Intestinal haemorrhage,True
+Intestinal infarction,True
+Intestinal varices haemorrhage,True
+Intra-abdominal haematoma,True
+Intra-abdominal haemorrhage,True
+Intra-aortic balloon placement,True
+Intra-cerebral aneurysm operation,True
+Intracardiac mass,True
+Intracardiac pressure increased,False
+Intracerebral haematoma evacuation,True
+Intracranial aneurysm,True
+Intracranial artery dissection,False
+Intracranial haematoma,True
+Intracranial haemorrhage neonatal,True
+Intracranial tumour haemorrhage,True
+Intracranial venous sinus stenosis,True
+Intramyocardial dissecting haematoma,True
+Intraocular haematoma,True
+Intraoperative cerebral artery occlusion,True
+Intrapartum haemorrhage,True
+Intrapericardial thrombosis,False
+Intratumoural haematoma,True
+Intraventricular haemorrhage,True
+Intraventricular haemorrhage neonatal,True
+Iris haemorrhage,True
+Irregular breathing,False
+Ischaemic cardiomyopathy,True
+Ischaemic cerebral infarction,True
+Ischaemic mitral regurgitation,True
+Ischaemic stroke,True
+Joint effusion,True
+Joint microhaemorrhage,True
+Joint swelling,True
+Jugular vein distension,False
+Jugular vein embolism,True
+Jugular vein haemorrhage,True
+Jugular vein occlusion,True
+Jugular vein thrombosis,True
+Junctional ectopic tachycardia,True
+Kawasaki's disease,True
+Ketoacidosis,True
+Ketonuria,True
+Ketosis,True
+Ketosis-prone diabetes mellitus,True
+Kidney contusion,True
+Kounis syndrome,True
+LDL/HDL ratio decreased,True
+LDL/HDL ratio increased,True
+Labile blood pressure,False
+Labile hypertension,True
+Lacrimal haemorrhage,True
+Lactic acidosis,False
+Lacunar infarction,True
+Lacunar stroke,True
+Lambl's excrescences,True
+Langerhans' cell histiocytosis,True
+Large intestinal haemorrhage,True
+Large intestinal ulcer haemorrhage,True
+Laryngeal haematoma,True
+Laryngeal haemorrhage,True
+Latent autoimmune diabetes in adults,True
+Lateral medullary syndrome,True
+Lateropulsion,True
+Lecithin-cholesterol acyltransferase deficiency,True
+Left atrial appendage closure implant,True
+Left ventricular diastolic collapse,False
+Left ventricular dilatation,False
+Left ventricular dysfunction,False
+Left ventricular end-diastolic pressure decreased,False
+Left ventricular enlargement,False
+Left ventricular failure,True
+Lenegre's disease,True
+Leriche syndrome,True
+Lip haematoma,True
+Lip haemorrhage,True
+Lipid management,True
+Lipid metabolism disorder,True
+Lipids abnormal,True
+Lipids decreased,True
+Lipids increased,True
+Lipoedema,True
+Lipoprotein (a) abnormal,True
+Lipoprotein (a) decreased,True
+Lipoprotein (a) increased,True
+Lipoprotein abnormal,True
+Lipoprotein increased,True
+Lipoprotein metabolism disorder,True
+Liver contusion,True
+Localised oedema,True
+Long QT syndrome,True
+Long QT syndrome congenital,True
+Loss of consciousness,False
+Low cardiac output syndrome,True
+Low density lipoprotein abnormal,True
+Low density lipoprotein decreased,True
+Low density lipoprotein increased,True
+Lower gastrointestinal haemorrhage,True
+Lower limb artery perforation,True
+Lower respiratory tract congestion,False
+Lown-Ganong-Levine syndrome,True
+Lupus myocarditis,False
+Lupus vasculitis,True
+Lymph node haemorrhage,True
+Lymph node infarction,True
+Lymphoedema,True
+Lymphovenous bypass,True
+MAGIC syndrome,True
+Mahler sign,True
+Malignant hypertension,True
+Malignant hypertensive heart disease,True
+Malignant middle cerebral artery syndrome,True
+Malignant renal hypertension,True
+Mallory-Weiss syndrome,True
+Maternal hypertension affecting foetus,True
+Maternally inherited diabetes and deafness,True
+May-Thurner syndrome,True
+Mean arterial pressure increased,True
+Mediastinal haematoma,True
+Mediastinal haemorrhage,True
+Medical device site bruise,True
+Medical device site haematoma,True
+Medical device site haemorrhage,True
+Medical device site joint effusion,True
+Medical device site joint swelling,True
+Medical device site phlebitis,False
+Medical device site thrombosis,True
+Medical device site vasculitis,True
+Medullary compression syndrome,False
+Melaena,True
+Melaena neonatal,True
+Meningorrhagia,True
+Menometrorrhagia,True
+Menstrual clots,True
+Mesenteric arterial occlusion,True
+Mesenteric arteriosclerosis,True
+Mesenteric artery embolism,True
+Mesenteric artery stenosis,True
+Mesenteric artery stent insertion,True
+Mesenteric artery thrombosis,True
+Mesenteric haematoma,True
+Mesenteric haemorrhage,True
+Mesenteric vascular insufficiency,True
+Mesenteric vascular occlusion,True
+Mesenteric vein embolism,True
+Mesenteric vein thrombosis,True
+Mesenteric venous occlusion,True
+Metabolic acidosis,False
+Metabolic stroke,True
+Metabolic syndrome,True
+Metanephrine urine abnormal,False
+Metanephrine urine increased,False
+Microembolism,True
+Microscopic polyangiitis,True
+Microvascular coronary artery disease,True
+Middle cerebral artery stroke,True
+Migrainous infarction,True
+Millard-Gubler syndrome,True
+Modified Rankin score decreased,False
+Modified Rankin score increased,False
+Modified Rodnan skin score abnormal,True
+Monogenic diabetes,True
+Monoparesis,True
+Monoplegia,True
+Mouth haemorrhage,True
+Mouth swelling,True
+Moyamoya disease,True
+Mucocutaneous haemorrhage,True
+Mucosal haemorrhage,True
+Muscle contusion,True
+Muscle haemorrhage,True
+Muscle infarction,True
+Muscle oedema,True
+Muscle swelling,True
+Myocardial calcification,False
+Myocardial depression,False
+Myocardial haemorrhage,True
+Myocardial hypoperfusion,True
+Myocardial hypoxia,True
+Myocardial infarction,True
+Myocardial injury,False
+Myocardial ischaemia,True
+Myocardial necrosis,True
+Myocardial necrosis marker increased,False
+Myocardial oedema,True
+Myocardial reperfusion injury,True
+Myocardial rupture,True
+Myocardial strain imaging abnormal,False
+Myocardial stunning,True
+Myocarditis,True
+Myocarditis-myositis-myasthenia gravis overlap syndrome,True
+Myopericarditis,True
+Myosin increased,False
+N-terminal prohormone brain natriuretic peptide abnormal,False
+N-terminal prohormone brain natriuretic peptide increased,False
+NIH stroke scale abnormal,False
+NIH stroke scale score decreased,False
+NIH stroke scale score increased,False
+Naevus haemorrhage,True
+Nail bed bleeding,True
+Nasal septum haematoma,True
+Negative pressure pulmonary oedema,True
+Neonatal bradyarrhythmia,True
+Neonatal cardiac failure,True
+Neonatal diabetes mellitus,True
+Neonatal dyspnoea,False
+Neonatal gastrointestinal haemorrhage,True
+Neonatal hyperglycaemia,True
+Neonatal hyponatraemia,True
+Neonatal pulmonary hypertension,True
+Neonatal sinus bradycardia,False
+Neonatal sinus tachycardia,False
+Neonatal tachyarrhythmia,True
+Neonatal tachycardia,False
+Neovaginal haemorrhage,True
+Nephritis haemorrhagic,True
+Nerve oedema,True
+Neurogenic hypertension,True
+Neurogenic pulmonary oedema,True
+New onset diabetes after transplantation,True
+Nipple exudate bloody,True
+Nocturnal dyspnoea,False
+Nocturnal hypertension,True
+Nodal arrhythmia,True
+Nodal rhythm,True
+Nodular vasculitis,True
+Non-cardiogenic pulmonary oedema,True
+Non-high-density lipoprotein cholesterol decreased,True
+Non-high-density lipoprotein cholesterol increased,True
+Non-pitting oedema,True
+Nonreassuring foetal heart rate pattern,False
+Norepinephrine abnormal,False
+Norepinephrine increased,False
+Normetanephrine urine increased,False
+Obesity,False
+Obstetrical pulmonary embolism,True
+Obstructive shock,True
+Occipital lobe stroke,True
+Ocular retrobulbar haemorrhage,True
+Ocular vasculitis,True
+Oedema,True
+Oedema blister,True
+Oedema due to cardiac disease,True
+Oedema due to hepatic disease,True
+Oedema due to renal disease,True
+Oedema mucosal,True
+Oedema neonatal,True
+Oedema peripheral,True
+Oedematous kidney,True
+Oesophageal haemorrhage,True
+Oesophageal intramural haematoma,True
+Oesophageal oedema,True
+Oesophageal ulcer haemorrhage,True
+Oesophageal varices haemorrhage,True
+Oesophagitis haemorrhagic,True
+Omental haemorrhage,True
+Omental oedema,True
+Ophthalmic artery occlusion,True
+Ophthalmic artery thrombosis,True
+Ophthalmic vascular thrombosis,True
+Ophthalmic vein thrombosis,True
+Optic ataxia,True
+Optic disc haemorrhage,True
+Optic nerve infarction,True
+Optic nerve sheath haemorrhage,True
+Oral blood blister,True
+Oral contusion,True
+Oral mucosa haematoma,True
+Oral purpura,True
+Orbital haematoma,True
+Orbital haemorrhage,True
+Oropharyngeal oedema,True
+Orthopnoea,False
+Orthostatic hypertension,True
+Orthostatic hypotension,False
+Osmotic demyelination syndrome,True
+Osteorrhagia,True
+Ovarian haematoma,True
+Ovarian haemorrhage,True
+Ovarian vein thrombosis,True
+Overweight,False
+Pacemaker generated arrhythmia,True
+Pacemaker syndrome,True
+Page kidney,True
+Paget-Schroetter syndrome,True
+Palpable purpura,True
+Palpitations,False
+Pancreatic haemorrhage,True
+Pancreatic infarction,True
+Pancreatic pseudocyst haemorrhage,True
+Pancreatitis haemorrhagic,True
+Pancreatogenous diabetes,True
+Papillary muscle haemorrhage,True
+Papillary muscle infarction,True
+Paradoxical embolism,True
+Paralysis,False
+Paranasal sinus haematoma,True
+Paranasal sinus haemorrhage,True
+Paraneoplastic pericarditis,True
+Paraneoplastic thrombosis,True
+Paraparesis,True
+Paraplegia,True
+Parasystole,True
+Parathyroid haemorrhage,True
+Paresis,True
+Parietal lobe stroke,True
+Parotid gland haemorrhage,True
+Paroxysmal arrhythmia,True
+Paroxysmal atrioventricular block,True
+Pelvic fluid collection,True
+Pelvic haematoma,True
+Pelvic haematoma obstetric,True
+Pelvic haemorrhage,True
+Pelvic venous thrombosis,True
+Penile artery occlusion,True
+Penile contusion,True
+Penile haematoma,True
+Penile haemorrhage,True
+Penile vein thrombosis,True
+Peptic ulcer haemorrhage,True
+Percutaneous coronary intervention,True
+Pericardial disease,False
+Pericardial drainage,False
+Pericardial drainage test abnormal,False
+Pericardial effusion,True
+Pericardial excision,False
+Pericardial haemorrhage,True
+Pericardial operation,False
+Pericardial repair,False
+Pericardial rub,False
+Pericardiodesis,False
+Pericardiolysis,False
+Pericardiotomy,False
+Pericarditis,True
+Pericarditis adhesive,True
+Pericarditis constrictive,True
+Perinatal stroke,True
+Perineal haematoma,True
+Perineal oedema,True
+Perinephric collection,True
+Perinephric oedema,True
+Periorbital haematoma,True
+Periorbital haemorrhage,True
+Periosteal haematoma,True
+Peripartum haemorrhage,True
+Peripheral arterial occlusive disease,True
+Peripheral arterial reocclusion,True
+Peripheral artery aneurysm rupture,True
+Peripheral artery angioplasty,True
+Peripheral artery bypass,True
+Peripheral artery occlusion,True
+Peripheral artery stent insertion,True
+Peripheral artery surgery,True
+Peripheral artery thrombosis,True
+Peripheral embolism,True
+Peripheral endarterectomy,True
+Peripheral exudative haemorrhagic chorioretinopathy,True
+Peripheral oedema neonatal,True
+Peripheral revascularisation,True
+Peripheral swelling,True
+Peripheral vascular haematoma,True
+Peripheral vein occlusion,True
+Peripheral vein thrombosis,True
+Peripheral vein thrombus extension,True
+Periphlebitis,False
+Periprocedural myocardial infarction,True
+Peritoneal haematoma,True
+Periventricular haemorrhage neonatal,True
+Petechiae,True
+Pharyngeal contusion,True
+Pharyngeal haematoma,True
+Pharyngeal haemorrhage,True
+Phlebectomy,True
+Phlebitis,False
+Phlebitis deep,False
+Phlebitis infective,False
+Pituitary apoplexy,True
+Pituitary crisis,False
+Pituitary haemorrhage,True
+Pituitary infarction,True
+Pituitary scan abnormal,False
+Placenta praevia haemorrhage,True
+Placental infarction,True
+Placental oedema,True
+Plasma viscosity abnormal,False
+Plasmin decreased,False
+Plasmin increased,True
+Plasmin inhibitor increased,False
+Plasminogen activator inhibitor,False
+Plasminogen activator inhibitor decreased,False
+Plasminogen decreased,False
+Plasminogen increased,False
+Platelet factor 4 decreased,False
+Pleural effusion,True
+Pleuropericarditis,True
+Pneumatic compression therapy,True
+Polyarteritis nodosa,True
+Polydipsia,False
+Polymenorrhagia,True
+Polymyalgia rheumatica,True
+Polyuria,False
+Popliteal artery entrapment syndrome,True
+Portal shunt procedure,True
+Portal vein cavernous transformation,True
+Portal vein embolism,True
+Portal vein occlusion,True
+Portal vein phlebitis,False
+Portal vein stent placement,True
+Portal vein thrombosis,True
+Portopulmonary hypertension,True
+Portosplenomesenteric venous thrombosis,True
+Post abortion haemorrhage,True
+Post angioplasty restenosis,False
+Post cardiac arrest syndrome,True
+Post procedural contusion,True
+Post procedural haematoma,True
+Post procedural haematuria,True
+Post procedural haemorrhage,True
+Post procedural myocardial infarction,True
+Post procedural pulmonary embolism,True
+Post procedural stroke,True
+Post pulmonary embolism syndrome,True
+Post stroke depression,True
+Post thrombotic syndrome,True
+Post transfusion purpura,True
+Post-cardiac injury syndrome,False
+Post-traumatic punctate intraepidermal haemorrhage,True
+Posthaemorrhagic hydrocephalus,True
+Postinfarction angina,True
+Postmenopausal haemorrhage,True
+Postoperative hypertension,True
+Postoperative thrombosis,True
+Postpartum haemorrhage,True
+Postpartum thrombosis,True
+Postpartum venous thrombosis,True
+Postprandial hypotension,False
+Pre-clinical heart failure,True
+Pre-eclampsia,True
+Precerebral arteriosclerosis,True
+Precerebral artery aneurysm,True
+Precerebral artery dissection,True
+Precerebral artery embolism,True
+Precerebral artery occlusion,True
+Precerebral artery thrombosis,True
+Prehypertension,True
+Prekallikrein increased,True
+Premature separation of placenta,True
+Pressotherapy,True
+Presymptomatic type 1 diabetes mellitus,True
+Prevertebral soft tissue swelling of cervical space,True
+Primary familial brain calcification,False
+Primary hypercholesterolaemia,True
+Prinzmetal angina,True
+Procedural haemorrhage,True
+Procedural hypertension,True
+Proctitis haemorrhagic,True
+Profundaplasty,True
+Prohormone brain natriuretic peptide abnormal,False
+Prohormone brain natriuretic peptide increased,False
+Prostatic haemorrhage,True
+Prosthetic cardiac valve thrombosis,True
+Prosthetic valve leaflet thickening,True
+Prosthetic vessel implantation,True
+Protein C increased,False
+Protein S abnormal,False
+Protein S increased,False
+Prothrombin fragment 1.2 increased,False
+Prothrombin level abnormal,False
+Prothrombin level decreased,False
+Prothrombin time abnormal,False
+Prothrombin time prolonged,False
+Prothrombin time ratio abnormal,False
+Prothrombin time ratio increased,False
+Pseudo-occlusion of internal carotid artery,True
+Pseudoaldosteronism,False
+Pseudodiabetes,True
+Pseudovasculitis,True
+Pulmonary alveolar haemorrhage,True
+Pulmonary angioplasty,True
+Pulmonary arterial hypertension,True
+Pulmonary arterial pressure abnormal,True
+Pulmonary arterial pressure increased,True
+Pulmonary arterial wedge pressure abnormal,False
+Pulmonary arterial wedge pressure increased,True
+Pulmonary arteriopathy,False
+Pulmonary artery arteriosclerosis,False
+Pulmonary artery dilatation,True
+Pulmonary artery dissection,True
+Pulmonary artery filling defect,True
+Pulmonary artery occlusion,True
+Pulmonary artery stent insertion,True
+Pulmonary artery therapeutic procedure,True
+Pulmonary artery thrombosis,True
+Pulmonary artery wall hypertrophy,True
+Pulmonary capillary haemangiomatosis,True
+Pulmonary congestion,False
+Pulmonary contusion,True
+Pulmonary embolism,True
+Pulmonary endarterectomy,True
+Pulmonary haematoma,True
+Pulmonary haemorrhage,True
+Pulmonary haemorrhage neonatal,True
+Pulmonary hypertension,True
+Pulmonary hypertensive crisis,True
+Pulmonary infarction,True
+Pulmonary microemboli,True
+Pulmonary oedema,True
+Pulmonary oedema neonatal,True
+Pulmonary thrombosis,True
+Pulmonary tumour thrombotic microangiopathy,True
+Pulmonary valve incompetence,True
+Pulmonary vascular disorder,False
+Pulmonary vascular resistance abnormality,True
+Pulmonary vasculitis,True
+Pulmonary vein occlusion,True
+Pulmonary vein stenosis,True
+Pulmonary veno-occlusive disease,True
+Pulmonary venous hypertension,True
+Pulmonary venous thrombosis,True
+Pulseless electrical activity,True
+Puncture site bruise,True
+Puncture site haematoma,True
+Puncture site haemorrhage,True
+Puncture site oedema,True
+Purpura,True
+Purpura fulminans,True
+Purpura neonatal,True
+Purpura non-thrombocytopenic,True
+Purpura senile,True
+Putamen haemorrhage,True
+QRS axis abnormal,False
+Quadriparesis,True
+Quadriplegia,True
+Radiation associated cardiac failure,True
+Radiation associated haemorrhage,True
+Radiation vasculitis,True
+Rapid correction of hyponatraemia,True
+Rebound tachycardia,False
+Rectal haemorrhage,True
+Rectal ulcer haemorrhage,True
+Red blood cell count decreased,False
+Red blood cell sedimentation rate increased,False
+Reexpansion pulmonary oedema,True
+Remnant hyperlipidaemia,True
+Remnant-like lipoprotein particles increased,True
+Renal arteritis,True
+Renal artery angioplasty,True
+Renal artery occlusion,True
+Renal artery perforation,True
+Renal artery revascularisation,True
+Renal artery thrombosis,True
+Renal cyst haemorrhage,True
+Renal embolism,True
+Renal haematoma,True
+Renal haemorrhage,True
+Renal hypertension,True
+Renal infarct,True
+Renal sympathetic nerve ablation,True
+Renal vascular resistance increased,False
+Renal vascular thrombosis,True
+Renal vasculitis,True
+Renal vein embolism,True
+Renal vein occlusion,True
+Renal vein thrombosis,True
+Renal-limited thrombotic microangiopathy,True
+Renin abnormal,False
+Renin increased,False
+Renin-angiotensin system inhibition,False
+Renovascular hypertension,True
+Reperfusion arrhythmia,True
+Respiratory failure,False
+Respiratory fatigue,False
+Respiratory paralysis,False
+Respiratory sinus arrhythmia magnitude abnormal,False
+Respiratory sinus arrhythmia magnitude decreased,False
+Respiratory sinus arrhythmia magnitude increased,False
+Respiratory tract haemorrhage,True
+Respiratory tract haemorrhage neonatal,True
+Restenosis,False
+Reticulocyte count increased,False
+Reticulocyte percentage abnormal,False
+Reticulocyte percentage increased,False
+Retinal aneurysm rupture,True
+Retinal artery embolism,True
+Retinal artery occlusion,True
+Retinal artery thrombosis,True
+Retinal haemorrhage,True
+Retinal infarction,True
+Retinal occlusive vasculitis,True
+Retinal vascular thrombosis,True
+Retinal vasculitis,True
+Retinal vein occlusion,True
+Retinal vein thrombosis,True
+Retinopathy haemorrhagic,True
+Retinopathy hypertensive,True
+Retrograde p-waves,False
+Retroperitoneal effusion,True
+Retroperitoneal haematoma,True
+Retroperitoneal haemorrhage,True
+Retroperitoneal oedema,True
+Retroplacental haematoma,True
+Revascularisation procedure,True
+Reversible cerebral vasoconstriction syndrome,True
+Reversible ischaemic neurological deficit,True
+Rheumatoid vasculitis,True
+Rhythm idioventricular,True
+Right atrial dilatation,True
+Right atrial enlargement,True
+Right atrial hypertrophy,True
+Right atrial pressure increased,True
+Right atrial volume increased,True
+Right hemisphere deficit syndrome,False
+Right ventricular diastolic collapse,False
+Right ventricular dilatation,True
+Right ventricular dysfunction,True
+Right ventricular ejection fraction decreased,True
+Right ventricular enlargement,True
+Right ventricular failure,True
+Right ventricular heave,True
+Right ventricular hypertension,True
+Right ventricular hypertrophy,True
+Right ventricular systolic pressure increased,True
+Ruptured cerebral aneurysm,True
+Russell's viper venom time abnormal,False
+SI QIII TIII pattern,True
+Scalp haematoma,True
+Scan myocardial perfusion abnormal,False
+Scleral haematoma,True
+Scleral haemorrhage,True
+Scleroedema,True
+Scrotal haematocoele,True
+Scrotal haematoma,True
+Scrotal haemorrhage,True
+Second impact syndrome,True
+Secondary aldosteronism,True
+Secondary hypertension,True
+Segmental arterial mediolysis,True
+Segmented hyalinising vasculitis,True
+Seizure,False
+Septic cerebral embolism,True
+Septic coagulopathy,False
+Septic phlebitis,False
+Shock haemorrhagic,True
+Shunt occlusion,True
+Shunt thrombosis,True
+Sigmoid sinus thrombosis,True
+Silent myocardial infarction,True
+Sinoatrial block,True
+Sinus arrest,True
+Sinus arrhythmia,True
+Sinus bradycardia,True
+Sinus node dysfunction,True
+Sinus tachycardia,True
+Skin haemorrhage,True
+Skin neoplasm bleeding,True
+Skin oedema,True
+Skin swelling,True
+Skin ulcer haemorrhage,True
+Slow response to stimuli,False
+Small intestinal haemorrhage,True
+Small intestinal ulcer haemorrhage,True
+Sneddon's syndrome,False
+Soft tissue haemorrhage,True
+Soluble ST2 increased,False
+Somatoparaphrenia,True
+Spermatic cord haemorrhage,True
+Spermatic vein thrombosis,True
+Spinal artery embolism,True
+Spinal artery thrombosis,True
+Spinal cord haematoma,True
+Spinal cord haemorrhage,True
+Spinal cord hypoxia,True
+Spinal cord infarction,True
+Spinal cord ischaemia,True
+Spinal cord oedema,True
+Spinal epidural haematoma,True
+Spinal epidural haemorrhage,True
+Spinal stroke,True
+Spinal subarachnoid haemorrhage,True
+Spinal subdural haematoma,True
+Spinal subdural haemorrhage,True
+Spinal vascular disorder,False
+Spinal vessel congenital anomaly,False
+Spleen contusion,True
+Splenic artery haemorrhage,True
+Splenic artery perforation,True
+Splenic artery thrombosis,True
+Splenic embolism,True
+Splenic haematoma,True
+Splenic haemorrhage,True
+Splenic infarction,True
+Splenic thrombosis,True
+Splenic varices haemorrhage,True
+Splenic vein occlusion,True
+Splenic vein thrombosis,True
+Splinter haemorrhages,True
+Spontaneous haematoma,True
+Spontaneous haemorrhage,True
+Spontaneous heparin-induced thrombocytopenia syndrome,True
+Spontaneous subdural haematoma,True
+Steroid diabetes,True
+Stoma site haemorrhage,True
+Stoma site phlebitis,False
+Stoma site thrombosis,True
+Stomatitis haemorrhagic,True
+Stress cardiomyopathy,True
+Stress echocardiogram abnormal,False
+Stroke in evolution,True
+Stroke volume decreased,False
+Strokectomy,True
+Subarachnoid haematoma,True
+Subarachnoid haemorrhage,True
+Subarachnoid haemorrhage neonatal,True
+Subcapsular hepatic fluid collection,True
+Subcapsular hepatic haematoma,True
+Subcapsular renal haematoma,True
+Subcapsular splenic haematoma,True
+Subchorionic haematoma,True
+Subchorionic haemorrhage,True
+Subclavian artery angioplasty,True
+Subclavian artery embolism,True
+Subclavian artery occlusion,True
+Subclavian artery perforation,True
+Subclavian artery thrombosis,True
+Subclavian coronary steal syndrome,True
+Subclavian steal syndrome,True
+Subclavian vein embolism,True
+Subclavian vein occlusion,True
+Subclavian vein perforation,True
+Subclavian vein thrombosis,True
+Subcortical stroke,True
+Subcutaneous fluid collection,True
+Subcutaneous haematoma,True
+Subdural effusion,True
+Subdural haematoma,True
+Subdural haematoma evacuation,True
+Subdural haemorrhage,True
+Subdural haemorrhage neonatal,True
+Subendocardial haemorrhage,True
+Subendocardial ischaemia,True
+Subfascial haematoma,True
+Subgaleal haematoma,True
+Subgaleal haemorrhage,True
+Subretinal haematoma,True
+Sudden cardiac death,True
+Sudden death,False
+Superficial siderosis of central nervous system,False
+Superficial vein thrombosis,True
+Superimposed pre-eclampsia,True
+Superior mediastinal syndrome,True
+Superior sagittal sinus thrombosis,True
+Superior vena cava occlusion,True
+Superior vena cava perforation,True
+Superior vena cava syndrome,True
+Supine hypertension,True
+Supra-aortic trunk stenosis,False
+Supraventricular bradycardia,True
+Supraventricular extrasystoles,True
+Supraventricular tachyarrhythmia,True
+Supraventricular tachycardia,True
+Surgical vascular shunt,True
+Surgical ventricular restoration,False
+Susac's syndrome,False
+Swelling,True
+Syncope,False
+Syndrome Z,True
+Systolic dysfunction,False
+Systolic hypertension,True
+Tachyarrhythmia,True
+Tachycardia,False
+Tachycardia foetal,False
+Tachycardia paroxysmal,False
+Takayasu's arteritis,True
+Temporal artery stenosis,True
+Temporary balloon occlusion test,True
+Temporary mechanical circulatory support,False
+Tendon sheath effusion,True
+Terson syndrome,True
+Testicular haemorrhage,True
+Testicular infarction,True
+Testicular swelling,True
+Tetany,False
+Thalamic infarction,True
+Thalamic microhaemorrhage,True
+Thalamic stroke,True
+Thalamus haemorrhage,True
+Third stage postpartum haemorrhage,True
+Thirst,False
+Thoracic haemorrhage,True
+Thrombectomy,True
+Thrombin time abnormal,False
+Thrombin time prolonged,False
+Thrombin-antithrombin III complex abnormal,False
+Thrombin-antithrombin III complex increased,False
+Thromboangiitis obliterans,True
+Thrombocytopenic purpura,True
+Thromboembolectomy,True
+Thrombolysis,True
+Thrombomodulin increased,True
+Thrombophlebitis,True
+Thrombophlebitis migrans,True
+Thrombophlebitis neonatal,True
+Thrombophlebitis septic,True
+Thrombosed varicose vein,True
+Thrombosis,True
+Thrombosis corpora cavernosa,True
+Thrombosis in device,True
+Thrombosis mesenteric vessel,True
+Thrombosis prophylaxis,True
+Thrombosis with thrombocytopenia syndrome,True
+Thrombotic cerebral infarction,True
+Thrombotic microangiopathy,True
+Thrombotic stroke,True
+Thrombotic thrombocytopenic purpura,True
+Thyroid haemorrhage,True
+Thyroid infarction,True
+Time above range,True
+Tongue haematoma,True
+Tongue haemorrhage,True
+Tonsillar haemorrhage,True
+Tooth pulp haemorrhage,True
+Tooth socket haemorrhage,True
+Torsade de pointes,True
+Total cholesterol/HDL ratio abnormal,True
+Total cholesterol/HDL ratio decreased,True
+Total cholesterol/HDL ratio increased,True
+Tracheal haemorrhage,True
+Transient ischaemic attack,True
+Transplant associated thrombotic microangiopathy,True
+Transverse sinus thrombosis,True
+Traumatic haematoma,True
+Traumatic haemorrhage,True
+Traumatic haemothorax,True
+Traumatic intracranial haematoma,True
+Traumatic intracranial haemorrhage,True
+Traumatic subarachnoid haemorrhage,True
+Tricuspid valve incompetence,True
+Tricuspid valve prolapse,False
+Tricuspid valve repair,False
+Tricuspid valve replacement,False
+Tricuspid valve sclerosis,False
+Tricuspid valve thickening,False
+Tricuspid valve thrombosis,True
+Trifascicular block,True
+Troponin I increased,True
+Troponin T increased,True
+Troponin increased,True
+Truncus coeliacus thrombosis,True
+Tumour embolism,True
+Tumour haemorrhage,True
+Tumour thrombectomy,True
+Tumour thrombosis,True
+Type 1 diabetes mellitus,True
+Type 2 diabetes mellitus,True
+Type 2 lepra reaction,True
+Type 3 diabetes mellitus,True
+Type I hyperlipidaemia,True
+Type II hyperlipidaemia,True
+Type III hyperlipidaemia,True
+Type IIa hyperlipidaemia,True
+Type IIb hyperlipidaemia,True
+Type IV hyperlipidaemia,True
+Type V hyperlipidaemia,True
+Tyramine reaction,False
+Ulcer haemorrhage,True
+Ultrasonic angiogram abnormal,True
+Ultrasound Doppler abnormal,True
+Umbilical cord haemorrhage,True
+Umbilical cord occlusion,True
+Umbilical cord thrombosis,True
+Umbilical haematoma,True
+Umbilical haemorrhage,True
+Underweight,False
+Unresponsive to stimuli,False
+Upper gastrointestinal haemorrhage,True
+Ureteric haemorrhage,True
+Urethral haemorrhage,True
+Urinary bladder clot evacuation,True
+Urinary bladder haematoma,True
+Urinary bladder haemorrhage,True
+Urinary occult blood,True
+Urinary occult blood positive,True
+Urine glucose/creatinine ratio abnormal,False
+Urine glucose/creatinine ratio decreased,False
+Urine glucose/creatinine ratio increased,False
+Urine ketone body present,True
+Urine osmolarity decreased,False
+Urine osmolarity increased,False
+Urine output increased,False
+Urine potassium abnormal,False
+Urine potassium increased,False
+Urine sodium abnormal,False
+Urine sodium decreased,False
+Urine sodium increased,False
+Urogenital haemorrhage,True
+Urticarial vasculitis,True
+Uterine haematoma,True
+Uterine haemorrhage,True
+Vaccination site bruising,True
+Vaccination site haematoma,True
+Vaccination site haemorrhage,True
+Vaccination site joint effusion,True
+Vaccination site joint swelling,True
+Vaccination site phlebitis,False
+Vaccination site thrombosis,True
+Vaccination site vasculitis,True
+Vaginal haematoma,True
+Vaginal haemorrhage,True
+Varicophlebitis,False
+Varicose ulceration,False
+Varicose vein ruptured,True
+Vascular access site bruising,True
+Vascular access site haematoma,True
+Vascular access site haemorrhage,True
+Vascular access site phlebitis,False
+Vascular access site rupture,True
+Vascular access site thrombosis,True
+Vascular anastomotic haemorrhage,True
+Vascular device occlusion,True
+Vascular encephalopathy,True
+Vascular graft,True
+Vascular graft haemorrhage,True
+Vascular graft occlusion,True
+Vascular graft thrombosis,True
+Vascular operation,True
+Vascular pseudoaneurysm ruptured,True
+Vascular pseudoaneurysm thrombosis,True
+Vascular purpura,True
+Vascular resistance pulmonary increased,True
+Vascular rupture,True
+Vascular stent insertion,True
+Vascular stent occlusion,True
+Vascular stent stenosis,True
+Vascular stent thrombosis,True
+Vasculitic rash,True
+Vasculitis,True
+Vasculitis gastrointestinal,True
+Vasculitis necrotising,True
+Vasodilation procedure,True
+Vasogenic cerebral oedema,True
+Vein of Galen aneurysmal malformation,True
+Vein rupture,True
+Vena cava embolism,True
+Vena cava filter insertion,True
+Vena cava filter removal,True
+Vena cava thrombosis,True
+Venogram abnormal,True
+Venoocclusive disease,True
+Venoocclusive liver disease,True
+Venous angioplasty,True
+Venous haemorrhage,True
+Venous occlusion,True
+Venous operation,True
+Venous perforation,True
+Venous pressure increased,False
+Venous pressure jugular abnormal,False
+Venous pressure jugular increased,False
+Venous recanalisation,True
+Venous recanalisation procedure,True
+Venous repair,True
+Venous stent insertion,True
+Venous thrombosis,True
+Venous thrombosis in pregnancy,True
+Venous thrombosis neonatal,True
+Ventricle rupture,True
+Ventricular arrhythmia,True
+Ventricular assist device insertion,False
+Ventricular asystole,True
+Ventricular compliance decreased,False
+Ventricular dysfunction,False
+Ventricular dyssynchrony,True
+Ventricular enlargement,False
+Ventricular extrasystoles,True
+Ventricular failure,True
+Ventricular fibrillation,True
+Ventricular flutter,True
+Ventricular hyperexcitability,True
+Ventricular outflow tract dredging,False
+Ventricular parasystole,True
+Ventricular pre-excitation,True
+Ventricular tachyarrhythmia,True
+Ventricular tachycardia,True
+Vertebral artery aneurysm,True
+Vertebral artery occlusion,True
+Vertebral artery perforation,True
+Vertebral artery thrombosis,True
+Vertebrobasilar arteriosclerosis,True
+Vertebrobasilar artery dissection,True
+Vertebrobasilar artery stenosis,True
+Vertebrobasilar dolichoectasia,False
+Vertebrobasilar infarction,True
+Vertebrobasilar insufficiency,True
+Vertebrobasilar stroke,True
+Very low density lipoprotein abnormal,True
+Very low density lipoprotein decreased,True
+Very low density lipoprotein increased,True
+Vessel puncture site bruise,True
+Vessel puncture site haematoma,True
+Vessel puncture site haemorrhage,True
+Vessel puncture site occlusion,True
+Vessel puncture site phlebitis,False
+Vessel puncture site thrombosis,True
+Viral vasculitis,True
+Visceral oedema,True
+Visceral venous thrombosis,True
+Visual acuity reduced transiently,True
+Visual agnosia,False
+Visual midline shift syndrome,True
+Vitreous haematoma,True
+Vitreous haemorrhage,True
+Vocal cord haemorrhage,True
+Von Willebrand's factor antibody positive,False
+Von Willebrand's factor multimers abnormal,False
+Vulval haematoma,True
+Vulval haematoma evacuation,True
+Vulval haemorrhage,True
+Walking distance test abnormal,False
+Wall motion score index abnormal,False
+Wandering pacemaker,True
+Water intoxication,False
+Wearable defibrillator therapy,False
+Weber's syndrome,True
+Weight decreased,False
+Weight increased,False
+Wellens' syndrome,True
+Withdrawal arrhythmia,True
+Withdrawal bleed,True
+Withdrawal hypertension,True
+Wolff-Parkinson-White syndrome,True
+Wolff-Parkinson-White syndrome congenital,True
+Wound haematoma,True
+Wound haemorrhage,True

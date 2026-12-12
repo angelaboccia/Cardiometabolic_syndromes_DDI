@@ -1,0 +1,104 @@
+ingredient,class,ICSRs as suspect
+LORLATINIB,ALK inhibitors,1517
+ALECTINIB,ALK inhibitors,563
+CRIZOTINIB,ALK inhibitors,334
+BRIGATINIB,ALK inhibitors,237
+CERITINIB,ALK inhibitors,15
+RELUGOLIX,Androgen deprivation prostate cancer,2490
+ABIRATERONE,Androgen deprivation prostate cancer,1160
+ENZALUTAMIDE,Androgen deprivation prostate cancer,1046
+APALUTAMIDE,Androgen deprivation prostate cancer,1010
+DAROLUTAMIDE,Androgen deprivation prostate cancer,887
+GOSERELIN,Androgen deprivation prostate cancer,541
+DEGARELIX,Androgen deprivation prostate cancer,297
+TRIPTORELIN,Androgen deprivation prostate cancer,274
+BICALUTAMIDE,Androgen deprivation prostate cancer,187
+HISTRELIN,Androgen deprivation prostate cancer,15
+FLUTAMIDE,Androgen deprivation prostate cancer,10
+NILUTAMIDE,Androgen deprivation prostate cancer,1
+LEUPRORELIN,Androgen deprivation prostate cancer,0
+DOXORUBICIN,Anthracycline chemotherapy,6311
+EPIRUBICIN,Anthracycline chemotherapy,1142
+DAUNORUBICIN,Anthracycline chemotherapy,1077
+IDARUBICIN,Anthracycline chemotherapy,304
+MITOXANTRONE,Anthracycline chemotherapy,154
+IMATINIB,BCR/ABL inhibitors,1802
+DASATINIB,BCR/ABL inhibitors,1012
+NILOTINIB,BCR/ABL inhibitors,764
+PONATINIB,BCR/ABL inhibitors,499
+BOSUTINIB,BCR/ABL inhibitors,338
+ENCORAFENIB,BRAF inhibitors,1169
+DABRAFENIB,BRAF inhibitors,781
+VEMURAFENIB,BRAF inhibitors,142
+IBRUTINIB,BTK inhibitors,2508
+ACALABRUTINIB,BTK inhibitors,1905
+AXICABTAGENE CILOLEUCEL,CAR-T/TIL therapies,1382
+BREXUCABTAGENE AUTOLEUCEL,CAR-T/TIL therapies,399
+TISAGENLECLEUCEL,CAR-T/TIL therapies,302
+LISOCABTAGENE MARALEUCEL,CAR-T/TIL therapies,136
+OBECABTAGENE AUTOLEUCEL,CAR-T/TIL therapies,50
+RIBOCICLIB,CDK4/6 inhibitors,4361
+ABEMACICLIB,CDK4/6 inhibitors,3590
+PALBOCICLIB,CDK4/6 inhibitors,2586
+OSIMERTINIB,EGFR inhibitors,3900
+ERLOTINIB,EGFR inhibitors,138
+AFATINIB,EGFR inhibitors,98
+LETROZOLE,Endocrine therapies breast cancer,2795
+ANASTROZOLE,Endocrine therapies breast cancer,1283
+TAMOXIFEN,Endocrine therapies breast cancer,526
+EXEMESTANE,Endocrine therapies breast cancer,497
+TOREMIFENE,Endocrine therapies breast cancer,20
+FLUOROURACIL,Fluoropyrimidines,4753
+GEMCITABINE,Fluoropyrimidines,4082
+CYTARABINE,Fluoropyrimidines,3586
+CAPECITABINE,Fluoropyrimidines,3030
+TRASTUZUMAB,HER2 targeted therapies,4338
+TRASTUZUMAB DERUXTECAN,HER2 targeted therapies,3391
+PERTUZUMAB,HER2 targeted therapies,2319
+TUCATINIB,HER2 targeted therapies,673
+TRASTUZUMAB EMTANSINE,HER2 targeted therapies,571
+LAPATINIB,HER2 targeted therapies,102
+NERATINIB,HER2 targeted therapies,57
+PEMBROLIZUMAB,Immune checkpoint inhibitors,12128
+NIVOLUMAB,Immune checkpoint inhibitors,6866
+DURVALUMAB,Immune checkpoint inhibitors,4294
+ATEZOLIZUMAB,Immune checkpoint inhibitors,3458
+IPILIMUMAB,Immune checkpoint inhibitors,3254
+TREMELIMUMAB,Immune checkpoint inhibitors,880
+CEMIPLIMAB,Immune checkpoint inhibitors,550
+AVELUMAB,Immune checkpoint inhibitors,220
+BINIMETINIB,MEK inhibitors,751
+SELUMETINIB,MEK inhibitors,449
+TRAMETINIB,MEK inhibitors,299
+COBIMETINIB,MEK inhibitors,145
+LENALIDOMIDE,Multiple myeloma therapies,18204
+CYCLOPHOSPHAMIDE,Multiple myeloma therapies,10055
+POMALIDOMIDE,Multiple myeloma therapies,5607
+DARATUMUMAB,Multiple myeloma therapies,3678
+BORTEZOMIB,Multiple myeloma therapies,3598
+MELPHALAN,Multiple myeloma therapies,1094
+CARFILZOMIB,Multiple myeloma therapies,936
+ISATUXIMAB,Multiple myeloma therapies,830
+THALIDOMIDE,Multiple myeloma therapies,670
+IXAZOMIB,Multiple myeloma therapies,638
+ELOTUZUMAB,Multiple myeloma therapies,105
+CARBOPLATIN,Other cancer treatments,10066
+PACLITAXEL,Other cancer treatments,7581
+OXALIPLATIN,Other cancer treatments,6018
+CISPLATIN,Other cancer treatments,3932
+DOCETAXEL,Other cancer treatments,3002
+IFOSFAMIDE,Other cancer treatments,1240
+GILTERITINIB,Other cancer treatments,446
+MIDOSTAURIN,Other cancer treatments,115
+ARSENIC TRIOXIDE,Other cancer treatments,89
+BEVACIZUMAB,VEGF inhibitors,7032
+LENVATINIB,VEGF inhibitors,3405
+AFLIBERCEPT,VEGF inhibitors,1500
+AXITINIB,VEGF inhibitors,557
+SUNITINIB,VEGF inhibitors,392
+RAMUCIRUMAB,VEGF inhibitors,295
+PAZOPANIB,VEGF inhibitors,257
+REGORAFENIB,VEGF inhibitors,224
+SORAFENIB,VEGF inhibitors,197
+CABOZANTINIB,VEGF inhibitors,169
+VANDETANIB,VEGF inhibitors,75
